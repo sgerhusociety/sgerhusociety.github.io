@@ -1,9 +1,9 @@
 _site/
+.agents/
+skills-lock.json
 .jekyll-cache/
 .jekyll-metadata
 .sass-cache/
 .venv/
 vendor/
 .bundle/
-
-/Gemfile.lock

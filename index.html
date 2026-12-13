@@ -13,29 +13,11 @@ title: 新加坡二胡学会
 	<p class="hero-description-en">Since 1995, we have been dedicated to promoting the art of Erhu and providing a platform for local Erhu enthusiasts to connect and learn.</p>
 </div>
 
-<!-- Featured Event Section -->
-<div class="featured-event">
-	<div class="featured-badge">✨ 圆满举行 Successfully Held</div>
-	<h2>《琴韵三十载 · 薪火传新声》二胡学会30周年音乐会圆满落幕</h2>
-	<h3 class="event-title-en">30th Anniversary Concert Successfully Held</h3>
-	<p class="event-date">🗓️ 2025年12月21日（星期日）晚</p>
-	<p class="event-date-en">21 December 2025 (Sunday) Evening</p>
-	<p class="event-venue">📍 SOTA Concert Hall</p>
-	<p class="event-description">感谢所有到场嘉宾、演奏者和工作人员！三十年的风雨兼程，三十年的弦音不辍。我们见证了这个特殊时刻，聆听了来自本地、马来西亚、日本和中国近六十位演奏员的精彩演出。</p>
-	<p class="event-description-en">Thank you to all attendees, performers and staff! We celebrated this milestone with performances from nearly 60 musicians from Singapore, Malaysia, Japan and China, showcasing the vibrant Erhu art in our multicultural society.</p>
-	<div class="event-actions">
-		<a href="{{ site.baseurl }}/blog/2025/12/22/30th-anniversary-concert" class="btn-secondary">📸 音乐会报道 Concert Report</a>
-		<a href="{{ site.baseurl }}/blog/2025/12/24/30th-anniversary-review" class="btn-secondary">💬 精彩回顾 Concert Review</a>
-		<a href="{{ site.baseurl }}/files/2025-12-30th-anniversary/2025-anniversary-concert-booklet.pdf" class="btn-secondary" target="_blank">📖 节目册 Programme</a>
-	</div>
-</div>
 
-<!-- Latest News Section -->
 <div class="blurb">
 	<h2 class="section-title">最新动态 Latest News</h2>
 
 	{% for post in site.posts limit:10 %}
-		{% if post.excerpt %}
 		<article class="post-preview">
 			<div class="post-header">
 				<span class="blog-in-home post-date">{{ post.date | date: "%Y年%m月%d日" }}</span>
@@ -44,23 +26,19 @@ title: 新加坡二胡学会
 				<a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
 			</h3>
 			<div class="post-excerpt">
-				{% assign content_before_separator = post.content | split: site.excerpt_separator | first %}
-				{% assign content_without_facebook = content_before_separator | replace: 'fb-video', 'fb-video-removed' %}
-				{% assign content_without_videos = content_without_facebook | replace: '<iframe', '<iframe-removed' %}
-				{{ content_without_videos | truncatewords: 100 }}
+				{{ post.excerpt | strip_html | truncatewords: 50 }}
 			</div>
 			<a class="read-more" href="{{ site.baseurl }}{{ post.url }}">阅读全文 →</a>
 		</article>
-			{% unless forloop.last %}
-				<hr class="post-divider">
-			{% endunless %}
-		{% endif %}
+		{% unless forloop.last %}
+			<hr class="post-divider">
+		{% endunless %}
 	{% endfor %}
 </div><!-- /.blurb -->
 
 <!-- Social Media Section -->
 <div class="social-media-section">
 	<h2 class="section-title">关注我们 Follow Us</h2>
-    {% include social-media.html %}	 
+    {% include social-media.html %}
 </div>
-<!--more-->
+

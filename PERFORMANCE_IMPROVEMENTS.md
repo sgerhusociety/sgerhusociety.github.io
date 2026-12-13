@@ -20,24 +20,11 @@ Based on the PageSpeed Insights analysis (https://pagespeed.web.dev/analysis/htt
 
 ## Implemented Optimizations (December 7, 2025)
 
-### 1. Enhanced Cache Headers ✅
-**File**: `_headers`
-- Added `stale-while-revalidate` for HTML (better perceived performance)
-- Added security headers (`X-Content-Type-Options`, `X-Frame-Options`, etc.)
-- Added comprehensive security and privacy headers
-- **Expected Impact**: Improved cache hit ratio, reduced bandwidth by ~1,286 KiB
-
-```
-/*.html
-  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
-  X-Content-Type-Options: nosniff
-
-/*
-  X-Frame-Options: SAMEORIGIN
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: geolocation=(), microphone=(), camera=()
-```
+### 1. Cache Headers (REVERTED — no effect on GitHub Pages)
+**File**: `_headers` — deleted.
+GitHub Pages ignores this file (it is Netlify/Cloudflare format). The headers it
+claimed were never actually sent. To get custom cache/security headers you would
+need a CDN in front of Pages (e.g. Cloudflare). Nothing was lost by removing it.
 
 ### 2. Image Optimization ✅
 **Files**: `_includes/center-caption-image.html`, `_layouts/default.html`

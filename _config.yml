@@ -1,11 +1,13 @@
 name: Singapore Erhu Society Official Website
 url: "https://sgerhusociety.com"
+description: "新加坡二胡学会 (Singapore Erhu Society) 成立于1995年，致力于推广和传承二胡艺术，促进新加坡华乐文化发展。"
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title
 excerpt_separator: <!--more-->
 
 # Exclude files from processing
 exclude:
+  - drafts
   - README.md
   - Gemfile
   - Gemfile.lock
@@ -28,6 +30,7 @@ defaults:
       path: ""
     values:
       layout: "default"
+      image: /files/og-image.webp
 
 plugins:
   - jekyll-feed

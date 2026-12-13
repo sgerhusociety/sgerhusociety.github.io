@@ -17,40 +17,21 @@
 		<!-- Preload critical resources -->
 		<link rel="preload" href="/assets/css/styles.css" as="style">
 		<link rel="preload" href="/files/logo.webp" as="image" type="image/webp">
-		<link rel="preload" href="/files/header.webp" as="image" type="image/webp">			<!-- SEO Meta Tags -->
-			<meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}新加坡二胡学会 (Singapore Erhu Society) 成立于1995年，致力于推广和传承二胡艺术，促进新加坡华乐文化发展。{% endif %}">
-			<meta name="keywords" content="新加坡二胡学会,Singapore Erhu Society,二胡,华乐,中国音乐,erhu,Chinese music,新加坡,Singapore{% if page.tags %},{{ page.tags | join: ',' }}{% endif %}">
-			<meta name="author" content="Singapore Erhu Society">
-			<meta name="robots" content="index, follow">
-			
-			<!-- Open Graph / Facebook -->
-			<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-		<meta property="og:url" content="{{ site.url }}{{ page.url }}">
-		<meta property="og:title" content="{% if page.title %}{{ page.title }} - 新加坡二胡学会{% else %}新加坡二胡学会 Singapore Erhu Society{% endif %}">
-		<meta property="og:description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}新加坡二胡学会成立于1995年，致力于推广和传承二胡艺术，促进新加坡华乐文化发展。{% endif %}">
-		<meta property="og:image" content="{{ site.url }}/files/{% if page.image %}{{ page.image }}{% else %}og-image.webp{% endif %}">
-		<meta property="og:image:width" content="584">
-		<meta property="og:image:height" content="268">
-		<meta property="og:image:type" content="image/webp">
-		<meta property="og:locale" content="zh_CN">
-			<meta property="og:locale:alternate" content="en_US">
-			<meta property="og:site_name" content="新加坡二胡学会 Singapore Erhu Society">
-			{% if page.layout == 'post' %}
-			<meta property="article:published_time" ge.date | date_to_xmlschema }}">
-			<meta property="article:author" content="Singapore Erhu Society">
-			{% if page.tags %}
-			{% for tag in page.tags %}
-			<meta property="article:tag" content="{{ tag }}">
-			{% endfor %}
-			{% endif %}
-			{% endif %}
-			
-		<!-- Twitter Card -->
-		<meta name="twitter:card" content="summary_large_image">
-		<meta name="twitter:url" content="{{ site.url }}{{ page.url }}">
-		<meta name="twitter:title" content="{% if page.title %}{{ page.title }} - 新加坡二胡学会{% else %}新加坡二胡学会 Singapore Erhu Society{% endif %}">
-		<meta name="twitter:description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}新加坡二胡学会成立于1995年，致力于推广和传承二胡艺术，促进新加坡华乐文化发展。{% endif %}">
-		<meta name="twitter:image" content="{{ site.url }}/files/{% if page.image %}{{ page.image }}{% else %}og-image.webp{% endif %}">			<!-- Structured Data (JSON-LD) -->
+		<link rel="preload" href="/files/header.webp" as="image" type="image/webp">
+
+		<!-- SEO: jekyll-seo-tag emits description/keywords/author/robots,
+		     og:* and twitter:* from page front matter. Only the post-only article:*
+		     meta lives here (seo-tag cannot do it). -->
+		{% if page.layout == 'post' %}
+		<meta property="article:author" content="Singapore Erhu Society">
+		{% if page.tags %}
+		{% for tag in page.tags %}
+		<meta property="article:tag" content="{{ tag }}">
+		{% endfor %}
+		{% endif %}
+		{% endif %}
+
+		<!-- Structured Data (JSON-LD) -->
 			<script type="application/ld+json">
 			{
 			  "@context": "https://schema.org",
@@ -69,10 +50,10 @@
 			    "name": "Singapore Erhu Society",
 			    "logo": {
 			      "@type": "ImageObject",
-			      "url": "{{ site.url }}/assets/images/logo.png"
+			      "url": "{{ site.url }}/files/logo.jpg"
 			    }
 			  },
-		  "image": "{{ site.url }}/assets/images/{% if page.image %}{{ page.image }}{% else %}header.jpg{% endif %}",
+		  "image": "{{ site.url }}/files/{% if page.image %}{{ page.image }}{% else %}og-image.webp{% endif %}",
 		  "description": "{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}"
 		  {% else %}
 		  "name": "Singapore Erhu Society",
@@ -84,16 +65,15 @@
 			  "contactPoint": {
 			    "@type": "ContactPoint",
 			    "contactType": "General Inquiries",
-			    "email": "sgerhusociety@gmail.com"
+			    "email": "sgerhusociety@yahoo.com.sg"
 			  },
 			  "sameAs": [
-			    "https://www.facebook.com/SgErhuSociety"
+			    "https://www.facebook.com/sgerhusociety"
 			  ]
 			  {% endif %}
 			}
 			</script>
 			
-		<title>{% if page.title %}{{ page.title }} - 新加坡二胡学会{% else %}新加坡二胡学会 Singapore Erhu Society{% endif %}</title>
 		<!-- link to main stylesheet -->
 		<link rel="icon" type="image/x-icon" href="/favicon.ico">
 		<link rel="icon" type="image/png" sizes="180x180" href="/favicon-180.png">
