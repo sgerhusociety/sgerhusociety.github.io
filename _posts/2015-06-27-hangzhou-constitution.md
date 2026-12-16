@@ -7,6 +7,7 @@ excerpt_en: "To promote the flourishing development of national music culture, b
 date: 2015-06-27
 bilingual: true
 ---
+<div data-lang="zh" lang="zh">
 ## 一、比赛宗旨
 
 为推动民族音乐文化的繁荣发展，拓宽器乐演奏艺术的全球视野，促进海内外二胡艺术的广泛交流，展示民族器乐的教学水平。2015'中国浙江首届国际二胡独奏邀请赛定于8月在杭州举行。
@@ -159,3 +160,159 @@ bilingual: true
 ### 2015’中国浙江首届国际二胡独奏邀请赛组织委员会
 
 ### 二零一五年一月
+
+</div>
+<div data-lang="en" lang="en" hidden>
+## I. Competition Purpose
+
+To promote the flourishing development of national music culture, broaden the global vision of instrumental performance art, facilitate extensive exchange of erhu art at home and abroad, and showcase the teaching level of national instrumental music. The 2015 China Zhejiang First International Erhu Solo Invitational Competition is scheduled to be held in Hangzhou in August.
+<!--more-->
+
+The competition is organised by the 2015 China Zhejiang First International Erhu Solo Invitational Competition Organising Committee. The committee comprises an adjudication panel, a supervision group and a secretariat.
+
+The organising committee appoints renowned musicians from home and abroad to form the adjudication panel. Under the committee's full supervision, the panel upholds the principles of fairness, impartiality and openness in adjudicating the competition, building a comprehensive and influential competitive exchange platform for participants.
+
+## II. Organisation
+
+### Host
+
+Zhejiang Musicians Association
+
+### Co-organisers
+
+Zhejiang Arts Vocational College
+
+Shanghai Music Publishing House
+
+Singapore Erhu Society
+
+Hangzhou West Lake Guoxue Academy
+
+### Contractor
+
+Erhu Professional Committee of Zhejiang Musicians Association
+
+Zhejiang Tianmu Piano Co., Ltd.
+
+### Support
+
+Hong Kong Huqin Association
+
+Hangzhou Performing Arts Industry Association
+
+### Website support
+
+[ Huain.com ](https://www.huain.com/)
+
+Zhejiang Musicians Association website
+
+## III. Eligibility
+
+All erhu players at home and abroad who meet the requirements of these rules may apply to participate.
+
+## IV. Competition Categories
+
+**Children**: Born after 1 June 2003 (inclusive);
+
+**Youth**: Born after 1 June 1997 (inclusive);
+
+**Adult**: Born before 1 June 1997;
+
+**Professional B**: Erhu majors in affiliated middle/primary schools and art secondary schools;
+
+**Professional A**: Erhu teachers in institutions, erhu teachers in affiliated middle/primary schools and art secondary schools, and erhu players from professional art troupes;
+
+**Overseas**: No age or professional restriction; applicants whose household registration is outside mainland China (overseas applicants may also choose the category corresponding to these rules based on their own situation and preference. Household registration is verified by passport or permanent resident ID).
+
+## V. Registration Venue and Dates
+
+Registration form address: Erhu Competition Organising Committee Office, Tianmu Piano, 135 Xueyuan Road, Hangzhou;
+
+Postal code: 310012
+
+Contact: Mr Li  Tel: 13805718001 (overseas callers prefix 86);
+
+Contact: Mr Wang  Tel: 0571-87759565 (overseas callers prefix 86);
+
+Registration period: 10 May to 15 June 2015.
+
+## VI. Registration Instructions
+
+1. Complete the registration form accurately and clearly as required (forms can be downloaded from the official website: Huain.com, www.huain.com; photocopies are valid).
+
+2. Submit two 2-inch ID photos (one to be affixed to the registration form) and a copy of household registration or ID card. Overseas participants must submit a copy of passport or permanent resident ID.
+
+3. Submit one self-selected piece for registration (the piece must be performed without accompaniment and recorded on VCD or DVD. The disc must contain no voice prompts; the disc must be labelled with the participant's name, category and piece title. Video must be recorded in one take, no segmented editing. Only VCD/DVD video discs are accepted; MD, CD and other audio materials are not accepted. Submitted materials will not be returned).
+
+4. Participants must pay the preliminary round fee of RMB 300 at registration. Participants may register directly at the Organising Committee office or by post (the preliminary fee must be transferred to the committee's designated account; please note the participant's name and category on the payment receipt, and mail the receipt together with other registration materials to the committee office).
+
+Postal registration address and recipient: Mr Wang, Erhu Competition Organising Committee Office, Tianmu Piano, 135 Xueyuan Road, Hangzhou. Postal code: 310012.
+
+Please transfer the preliminary round fee to the committee's designated account:
+
+Industrial and Commercial Bank of China  6222 0812 0200 5770 597  Account name: Li Xingjia
+
+## VII. Competition Format and Dates/Venues
+
+The competition consists of three rounds: preliminary, semifinal and final.
+
+### Preliminary Round
+
+Date: 27 June 2015  Adjudicators review the self-selected piece on the video disc.
+
+Venue: Hangzhou
+
+### Semifinal Round
+
+Date: 8-9 August 2015  Perform the same self-selected piece as the preliminary round live, time limit 6 minutes (deduction for overtime).
+
+Venue: Hangzhou (specific venue to be announced)
+
+### Final Round
+
+Date: 9-10 August 2015  Perform one prescribed piece live, time limit 6 minutes (deduction for overtime).
+
+Venue: Hangzhou (specific venue to be announced)
+
+During the semifinal and final rounds, the chief adjudicator has the right to stop a performance or designate a segment for the participant to play. If scores are tied in any category's final, the adjudication panel will rank participants based on semifinal scores.
+
+## VIII. Prescribed Final Rounds Pieces
+
+**Children**: Little Flower Drum, A Good Time, Horse Race, Joyfully Delivering Public Grain, Bird Songs Amid Empty Mountains, Grapes Are Ripe
+
+**Youth**: Moonlit Night, Beijing Has a Golden Sun, Jiangnan Spring Scenery, Great Wall Capriccio (2nd movement), The Red Army Brother Is Back, Sunshine Dappled Over Tashkurgan
+
+**Adult**: Village Scene, Sighing in Sickness, River Water, New Grassland Herders, Walking the Streets, Third Erhu Rhapsody
+
+**Professional B**: The People's Wish of Honghu, Qinqiang Theme Capriccio, Spring River Water Warms, Soul Sculpted on Snowy Mountain, First Erhu Rhapsody, Song of the Wanderer
+
+**Professional A**: Cold Wind Spring Song, Ballad of Lan Huahua, Sanmenxia Fantasy, Tathagata, Fourth Erhu Rhapsody, Carmen Fantasy
+
+**Overseas**: March of Progress, Mi Hu Diao, Yubei Narrative, Autumn Rhyme, One Flower, Second Erhu Rhapsody
+
+## IX. Awards
+
+1. Each category has Gold, Silver and Bronze awards. The number of Gold, Silver and Bronze awards per category is determined by the Organising Committee based on the number of participants advancing to the semifinal.
+
+2. The instructor of each Gold award winner will receive the Outstanding Erhu Teacher Award.
+
+## X. Notes
+
+1. The Organising Committee holds the rights to broadcast, televise, stream online, use, publish and distribute audio-visual products of this competition.
+
+2. Overseas participants (including accompanying persons) must arrange their own visas and personal travel insurance.
+
+3. Overseas participants must bear their own accommodation, meals and transport costs during the competition.
+
+For the convenience of overseas semifinal and final participants, the Organising Committee will provide hotel booking and accommodation/meals services. The accommodation and meals fee for the three semifinal/final days (8, 9, 10 August) is RMB 2,000 per person (four-star hotel superior standard double room). *Single room supplement available at extra cost. Overseas semifinal participants requiring this service must transfer the RMB 400 deposit to the designated account within one week of receiving the semifinal notice. Participants must present the deposit transfer receipt and pay the balance at semifinal registration.
+
+Domestic participant accommodation arrangements will be detailed in the semifinal notice.
+
+4. In the event of force majeure causing cancellation, the Organising Committee will publish relevant information on the designated website.
+
+The final interpretation rights of these rules belong to the Organising Committee.
+
+### 2015' China Zhejiang First International Erhu Solo Invitational Competition Organising Committee
+
+### January 2015
+</div>
