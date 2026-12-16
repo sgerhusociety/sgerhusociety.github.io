@@ -4,7 +4,6 @@ title: 学会简介
 title_en: Society Introduction
 bilingual: true
 ---
-{% include lang-toggle.html %}
 
 <h2 data-lang="zh">学会简介</h2>
 <h2 data-lang="en" hidden>Society Introduction</h2>

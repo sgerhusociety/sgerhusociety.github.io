@@ -4,7 +4,6 @@ title: 学会宗旨
 title_en: Society Objectives
 bilingual: true
 ---
-{% include lang-toggle.html %}
 
 <h2 data-lang="zh">学会宗旨</h2>
 <h2 data-lang="en" hidden>Society Objectives</h2>

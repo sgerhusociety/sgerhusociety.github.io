@@ -8,10 +8,11 @@
             try { return localStorage.getItem(KEY) === 'en' ? 'en' : 'zh'; } catch (e) { return 'zh'; }
         }
         function apply(lang) {
-            // Scope to main content: an unscoped '[data-lang]' also matches <html>
-            // (the no-flash head script sets data-lang on it), and hiding <html>
-            // blanks the whole page.
-            document.querySelectorAll('main [data-lang]').forEach(function (el) {
+            // Scope to 'body [data-lang]': the selector always matches inside <body>
+            // only, and every data-lang element lives inside <body>, so <html> (which
+            // the no-flash head script tags with data-lang) can never match and can
+            // never be hidden — that was the page-blanking bug.
+            document.querySelectorAll('body [data-lang]').forEach(function (el) {
                 el.hidden = el.getAttribute('data-lang') !== lang;
             });
             var btn = document.getElementById('langToggle');
@@ -31,6 +32,14 @@
                 var siteName = 'Singapore Erhu Society Official Website';
                 document.title = (lang === 'en' ? enTitle : zhTitle) + ' | ' + siteName;
             }
+            // Nav links: swap visible text and aria-label to the selected language.
+            document.querySelectorAll('nav a[data-label-zh]').forEach(function (a) {
+                var label = lang === 'en' ? a.getAttribute('data-label-en') : a.getAttribute('data-label-zh');
+                if (!label) return;
+                a.setAttribute('aria-label', label);
+                var span = a.querySelector('span[data-lang-zh]');
+                if (span) span.textContent = label;
+            });
             try { localStorage.setItem(KEY, lang); } catch (e) {}
         }
         // Apply saved preference once the DOM is parsed. The include sits mid-body

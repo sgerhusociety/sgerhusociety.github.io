@@ -1,7 +1,9 @@
 ---
 layout: post
 title: "城里的月光"
+title_en: "Moonlight in the City"
 date: 2020-05-01
+bilingual: true
 ---
 {% include facebookPlayer.html id="308934080096867" %}
 

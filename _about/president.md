@@ -4,7 +4,6 @@ title: 会长简介
 title_en: President's Profile
 bilingual: true
 ---
-{% include lang-toggle.html %}
 
 <h2 data-lang="zh">会长简介</h2>
 <h2 data-lang="en" hidden>President's Profile</h2>

@@ -1,9 +1,13 @@
 ---
 layout: post
 title: "“琴缘2023”展现二胡多变魅力"
+title_en: "Qin Yuan 2023 Showcases the Erhu's Versatile Charm"
 date: 2024-01-10
+bilingual: true
 ---
 {% include center-caption-image.html src="/files/QinYuanConcert-report.png" maxWidth="100%" %}
 <!--more-->
 
 来源：《联合早报》
+Source: Lianhe Zaobao
+Source: Lianhe Zaobao

@@ -4,7 +4,6 @@ title: 执委
 title_en: Executive Committee
 bilingual: true
 ---
-{% include lang-toggle.html %}
 
 <h2 data-lang="zh">执委</h2>
 <h2 data-lang="en" hidden>Executive Committee</h2>

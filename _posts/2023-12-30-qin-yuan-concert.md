@@ -1,7 +1,9 @@
 ---
 layout: post
 title: "《琴缘》音乐会预告"
+title_en: "Qin Yuan Concert"
 date: 2023-12-30
+bilingual: true
 excerpt_separator: <!--more-->
 ---
 {% include center-caption-image.html src="/files/QinYuanConcert.png" maxWidth="70%" %}

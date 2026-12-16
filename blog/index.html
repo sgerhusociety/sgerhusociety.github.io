@@ -1,35 +1,39 @@
 ---
 layout: default
 title: 活动动态 News & Events
+title_en: News & Events
+bilingual: true
+description: 浏览新加坡二胡学会的最新活动、音乐会和学会动态。
 ---
 
 <div class="page-header">
-  <h1>{{ page.title }}</h1>
-  <p class="page-description">浏览我们的最新活动、音乐会和二胡学会动态</p>
+  <h1><span data-lang="zh">{{ page.title }}</span><span data-lang="en" hidden>{{ page.title_en }}</span></h1>
+  <p class="page-description"><span data-lang="zh">浏览我们的最新活动、音乐会和二胡学会动态</span><span data-lang="en" hidden>Browse our latest activities, concerts, and society updates</span></p>
   <p class="page-description-en">Browse our latest activities, concerts, and society updates</p>
 </div>
 
 <div class="blog-container">
   {% for post in site.posts limit:15 %}
+    {% assign post_excerpt_en = post.excerpt_en | default: post.excerpt %}
     <article class="blog-post-card">
       <div class="post-meta">
         <span class="post-date">{{ post.date | date: "%Y年%m月%d日" }}</span>
       </div>
       <h2 class="post-title">
-        <a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a>
+        <a href="{{ post.url }}" title="{{ post.title }}"><span data-lang="zh">{{ post.title }}</span><span data-lang="en" hidden>{{ post.title_en | default: post.title }}</span></a>
       </h2>
       {% if post.excerpt %}
         <div class="post-excerpt">
-          {{ post.excerpt | strip_html | truncatewords: 50 }}
+          <span data-lang="zh">{{ post.excerpt | strip_html | truncatewords: 50 }}</span>
+          <span data-lang="en" hidden>{{ post_excerpt_en | strip_html | truncatewords: 50 }}</span>
         </div>
-        <a href="{{ post.url }}" class="read-more-link">阅读全文 →</a>
+        <a href="{{ post.url }}" class="read-more-link"><span data-lang="zh">阅读全文 →</span><span data-lang="en" hidden>Read more →</span></a>
       {% endif %}
     </article>
   {% endfor %}
 </div>
 
 <div class="blog-archive-link">
-  <p>查看更多历史活动，请访问 <a href="/archive">📚 活动归档</a></p>
+  <p><span data-lang="zh">查看更多历史活动，请访问 <a href="/archive">📚 活动归档</a></span><span data-lang="en" hidden>For more past events, visit the <a href="/archive">Archive</a></span></p>
   <p class="archive-link-en">For more past events, visit the <a href="/archive">Archive</a></p>
 </div>
-  

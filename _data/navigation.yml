@@ -1,10 +1,15 @@
 - name: 🏠 主页
+  name_en: 🏠 Home
   link: /
 - name: ℹ️ 关于
+  name_en: ℹ️ About
   link: /about
 - name: 📰 动态
+  name_en: 📰 News
   link: /blog
 - name: 📚 归档
+  name_en: 📚 Archive
   link: /archive
 - name: ✉️ 联系
+  name_en: ✉️ Contact
   link: /contact-us

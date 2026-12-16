@@ -4,7 +4,6 @@ title: 学会顾问
 title_en: Society Advisors
 bilingual: true
 ---
-{% include lang-toggle.html %}
 
 <h2 data-lang="zh">学会顾问</h2>
 <h2 data-lang="en" hidden>Society Advisors</h2>

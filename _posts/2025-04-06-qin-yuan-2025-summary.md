@@ -1,7 +1,9 @@
 ---
 layout: post
 title: "《琴缘2025》音乐会"
+title_en: "Qin Yuan 2025 Concert Review"
 date: 2025-04-06
+bilingual: true
 ---
 {% include center-caption-image.html src="/files/2025-qin-yuan-concert/4.jpg" %}
 

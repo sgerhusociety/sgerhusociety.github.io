@@ -1,7 +1,9 @@
 ---
 layout: post
 title: '【艺评】创新呈现方式为二胡演奏增色——"琴缘2024"音乐会'
+title_en: "Innovative Presentation Adds Colour to Erhu Performance - Qin Yuan 2024"
 date: 2024-12-11
+bilingual: true
 ---
 {% include center-caption-image.html src="/files/2024-qinyuan-concert/zaobao-report.jpg" %}
 

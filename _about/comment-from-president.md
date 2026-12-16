@@ -4,7 +4,6 @@ title: 会长的话
 title_en: Message from the President
 bilingual: true
 ---
-{% include lang-toggle.html %}
 
 <h2 data-lang="zh">会长的话</h2>
 <h2 data-lang="en" hidden>Message from the President</h2>
@@ -24,5 +23,5 @@ bilingual: true
 <p lang="zh" data-lang="zh">王方亮</p>
 <p lang="en" data-lang="en" hidden>Wang Fang Liang</p>
 
-<p lang="zh" data-lang="zh">2014年9月31日</p>
-<p lang="en" data-lang="en" hidden>31 September 2014</p>
+<p lang="zh" data-lang="zh">2014年9月30日</p>
+<p lang="en" data-lang="en" hidden>30 September 2014</p>
