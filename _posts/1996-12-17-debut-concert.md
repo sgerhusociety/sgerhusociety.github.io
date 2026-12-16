@@ -1,7 +1,9 @@
 ---
 layout: post
 title: "Erhu Society Stages Debut Concert"
+title_en: "Erhu Society Stages Debut Concert"
 date: 1996-12-17
+bilingual: true
 ---
 {% include center-caption-image.html src="/files/debut-concert.png" maxWidth="70%" %}
 

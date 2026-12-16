@@ -1,7 +1,9 @@
 ---
 layout: post
 title: "2015'中国浙江首届国际二胡独奏邀请赛章程"
+title_en: "2015 China Zhejiang First International Erhu Solo Invitational Competition Rules"
 date: 2015-06-27
+bilingual: true
 ---
 ## 一、比赛宗旨
 

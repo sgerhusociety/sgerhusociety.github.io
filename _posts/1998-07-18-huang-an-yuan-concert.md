@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "黄安源父子胡琴音乐会"
+title_en: "Huang Anyuan & Son Huqin Concert"
 date: 1998-07-18
+bilingual: true
 ---
 
 {% include youtubePlayer.html id="Vr-yrJ0tIYk" %}
 
+<div data-lang="zh" lang="zh">
 新加坡二胡学会将在本月19日晚上8点，在新加坡发展银行礼堂举行黄安源父子胡琴音乐会。
 <!--more-->
 
@@ -23,6 +26,27 @@ date: 1998-07-18
 
 黄安源父子音乐上，他们父子除了各自独奏节目外，还有齐奏、重奏等。演出节目包括《二泉映月》、《红梅随想曲》、《霍拉舞曲》、《卡门幻想曲》等等。
 
-来源：《联合早报》 1998年7月18日 （早报副刊 艺苑）
+来源：《联合早报》 1998年7月18日 （早报副刊 艺苑）
+</div>
+<div data-lang="en" lang="en" hidden>
+The Singapore Erhu Society will hold the Huang Anyuan & Son Huqin Concert on 19 July at 8 pm at the DBS Auditorium.
+<!--more-->
+
+Renowned huqin performer Huang Anyuan is one of the most active and accomplished Chinese instrumentalists in today's music scene and recording industry. He is also the director and assistant conductor of the Hong Kong Chinese Orchestra.
+
+Over the past twenty years, in addition to touring overseas with his orchestra and serving as soloist, he has given over a hundred solo concerts in Hong Kong, Taiwan and around the world. He has been hailed as "a treasure of traditional Chinese music", and television stations in various places have produced his personal album features.
+
+Among the pieces Huang Anyuan performs, the most influential is perhaps the "Butterfly Lovers", adapted from the violin concerto. Over the past decade or more, he has performed the "Butterfly Lovers" gaohu concerto nearly 100 times — truly masterful.
+
+## Besides solos, the father and son also perform in unison and ensemble
+
+Huang Anyuan's son Huang Chenda is currently a gaohu player with the Singapore Chinese Orchestra, a graduate of the Central Conservatory of Music in Beijing. Now 23, he began learning the erhu from his father at age 5, and by age 7 was already giving solo performances in Hong Kong, Macau, and Taiwan, and was often invited to perform on radio, earning the media's unanimous praise as a "child prodigy".
+
+In 1984, when Huang Chenda was 9, he entered the Hong Kong inter-school music competition for the first time and won the erhu open category championship — the youngest winner in the competition's history in that category. Since then, he has won numerous awards in various music competitions held in China, Hong Kong and Taiwan, attracting wide attention.
+
+Musically, the Huang father and son, in addition to their respective solo programmes, also perform in unison and ensemble. The performance programme includes "Moon Reflected in the Second Spring", "Red Plum Capriccio", "Horla Dance", "Carmen Fantasy" and more.
+
+Source: Lianhe Zaobao, 18 July 1998 (Zaobao Supplement, Arts World)
+</div>
 
 {% include center-caption-image.html src="/files/huang-an-yuan-concert.png" maxWidth="70%" %}
