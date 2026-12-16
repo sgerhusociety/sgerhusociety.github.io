@@ -27,7 +27,7 @@ description: 按年份浏览新加坡二胡学会历年活动与新闻。
             <div class="archive-posts">
                 {% for post in year.items %}
                 <div class="archive-post-item">
-                    <span class="archive-post-date">{{ post.date | date: "%m月%d日" }}</span>
+                    <span class="archive-post-date"><span data-lang="zh">{{ post.date | date: "%m月%d日" }}</span><span data-lang="en" hidden>{{ post.date | date: "%d %b" }}</span></span>
                     <a href="{{ post.url }}" class="archive-post-title"><span data-lang="zh">{{ post.title }}</span><span data-lang="en" hidden>{{ post.title_en | default: post.title }}</span></a>
                     {% if post.excerpt %}
                     <p class="archive-post-excerpt"><span data-lang="zh">{{ post.excerpt | strip_html | truncatewords: 30 }}</span><span data-lang="en" hidden>{{ post.excerpt_en | default: post.excerpt | strip_html | truncatewords: 30 }}</span></p>

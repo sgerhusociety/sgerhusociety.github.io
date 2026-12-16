@@ -1674,6 +1674,12 @@ hr[style*="border-width:2px"] {
         white-space: nowrap;
         font-family: 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
     }
+
+    .lang-toggle {
+        padding: 8px 10px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
     
     .post-preview, .post {
         padding: 15px;
@@ -1728,33 +1734,40 @@ hr[style*="border-width:2px"] {
 }
 
 /* Language toggle (bilingual pages) */
+nav ul li.lang-toggle-nav {
+    margin-left: auto;
+}
+
 .lang-toggle-wrap {
-    text-align: right;
-    margin-bottom: 10px;
+    display: contents;
 }
 
 .lang-toggle {
     display: inline-flex;
     align-items: center;
-    padding: 8px 20px;
-    background: #fff;
-    color: #8b4513;
-    border: 2px solid #8b4513;
-    border-radius: 6px;
+    height: 100%;
+    padding: 15px 25px;
+    background: transparent;
+    color: #fff;
+    border: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif;
     font-size: 1em;
-    font-weight: 600;
+    font-weight: 500;
     cursor: pointer;
     transition: all 0.3s ease;
 }
 
 .lang-toggle:hover {
-    background: #8b4513;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-bottom-color: #ffd700;
     color: #fff;
 }
 
 .lang-toggle:focus {
     outline: 3px solid #ffd700;
-    outline-offset: 2px;
+    outline-offset: -3px;
 }
 
 /* Back to Top Button */

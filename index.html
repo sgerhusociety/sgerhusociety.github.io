@@ -24,7 +24,7 @@ description: 新加坡二胡学会成立于1995年，致力于推广二胡艺术
 		{% assign post_excerpt_en = post.excerpt_en | default: post.excerpt %}
 		<article class="post-preview">
 			<div class="post-header">
-				<span class="blog-in-home post-date">{{ post.date | date: "%Y年%m月%d日" }}</span>
+				<span class="blog-in-home post-date"><span data-lang="zh">{{ post.date | date: "%Y年%m月%d日" }}</span><span data-lang="en" hidden>{{ post.date | date: "%d %b %Y" }}</span></span>
 			</div>
 			<h3 class="post-title">
 				<a href="{{ site.baseurl }}{{ post.url }}"><span data-lang="zh">{{ post.title }}</span><span data-lang="en" hidden>{{ post.title_en | default: post.title }}</span></a>
