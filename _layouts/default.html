@@ -99,7 +99,12 @@
 			</picture>
 		</div> <!-- /#headimage -->
 			
-			{% include navigation.html %}			<main id="main-content" role="main" class="container">
+			{% include navigation.html %}
+			{% if page.bilingual %}
+			<main id="main-content" role="main" class="container container-bilingual" data-bilingual-page>
+			{% else %}
+			<main id="main-content" role="main" class="container">
+			{% endif %}
 			
 			{{ content }}
 			

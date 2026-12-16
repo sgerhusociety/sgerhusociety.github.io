@@ -1727,6 +1727,36 @@ hr[style*="border-width:2px"] {
     }
 }
 
+/* Language toggle (bilingual pages) */
+.lang-toggle-wrap {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 20px;
+    background: #fff;
+    color: #8b4513;
+    border: 2px solid #8b4513;
+    border-radius: 6px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.lang-toggle:hover {
+    background: #8b4513;
+    color: #fff;
+}
+
+.lang-toggle:focus {
+    outline: 3px solid #ffd700;
+    outline-offset: 2px;
+}
+
 /* Back to Top Button */
 .back-to-top {
     position: fixed !important;

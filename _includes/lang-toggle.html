@@ -1,0 +1,28 @@
+<div class="lang-toggle-wrap">
+    <button type="button" id="langToggle" class="lang-toggle" aria-pressed="false">English</button>
+</div>
+<script>
+    (function () {
+        var btn = document.getElementById('langToggle');
+        if (!btn) return;
+        var KEY = 'sgh-lang';
+        function apply(lang) {
+            document.querySelectorAll('[data-lang]').forEach(function (el) {
+                el.hidden = el.getAttribute('data-lang') !== lang;
+            });
+            var en = lang === 'en';
+            btn.setAttribute('aria-pressed', en ? 'true' : 'false');
+            btn.textContent = en ? '中文' : 'English';
+            document.documentElement.lang = en ? 'en' : 'zh-CN';
+            var base = document.title.replace(/^(关于我们|About Us) \| /, '');
+            document.title = (en ? 'About Us | ' : '关于我们 | ') + base;
+            try { localStorage.setItem(KEY, lang); } catch (e) {}
+        }
+        var saved = 'zh';
+        try { saved = localStorage.getItem(KEY) || 'zh'; } catch (e) {}
+        apply(saved === 'en' ? 'en' : 'zh');
+        btn.addEventListener('click', function () {
+            apply(btn.getAttribute('aria-pressed') === 'true' ? 'zh' : 'en');
+        });
+    })();
+</script>
