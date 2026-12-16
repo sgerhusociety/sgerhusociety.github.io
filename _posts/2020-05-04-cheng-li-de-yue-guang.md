@@ -2,6 +2,8 @@
 layout: post
 title: "城里的月光"
 title_en: "Moonlight in the City"
+excerpt: "经过一周的拍摄，收集和制作，我们的视频终于新鲜出炉了！新加坡二胡学会来自本地与马来西亚、日本、中国、纽西兰、澳洲等的五十位会员，在这个艰难的抗疫时期，从世界各地奏响《城里的月光》，用我们的琴声一同献上我们对新加坡最真挚的祝福，也为在一线抗疫的人员加油打气。"
+excerpt_en: "After a week of filming, collecting and editing, our video is finally ready! Fifty members of the Singapore Erhu Society, from Singapore, Malaysia, Japan, China, New Zealand, Australia and other places, performed \"Moonlight in the City\" from around the world during the difficult pandemic period, offering our sincerest wishes for Singapore and cheering on those on the front line."
 date: 2020-05-01
 bilingual: true
 ---

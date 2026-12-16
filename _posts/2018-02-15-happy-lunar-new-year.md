@@ -2,6 +2,8 @@
 layout: post
 title: "2018新春快乐"
 title_en: "Happy 2018 Lunar New Year"
+excerpt: "新加坡二胡学会祝愿大家新春快乐，万事如意！🎊🎉"
+excerpt_en: "The Singapore Erhu Society wishes everyone a happy Lunar New Year and may all things go as you wish! 🎊🎉"
 date: 2018-02-15
 bilingual: true
 ---

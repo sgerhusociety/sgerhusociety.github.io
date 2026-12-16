@@ -2,6 +2,8 @@
 layout: post
 title: "2015'中国浙江首届国际二胡独奏邀请赛章程"
 title_en: "2015 China Zhejiang First International Erhu Solo Invitational Competition Rules"
+excerpt: "为推动民族音乐文化的繁荣发展，拓宽器乐演奏艺术的全球视野，促进海内外二胡艺术的广泛交流，展示民族器乐的教学水平。2015'中国浙江首届国际二胡独奏邀请赛定于8月在杭州举行。"
+excerpt_en: "To promote the flourishing development of national music culture, broaden the global vision of instrumental performance art, facilitate extensive exchange of erhu art at home and abroad, and showcase the teaching level of national instrumental music. The 2015 China Zhejiang First International Erhu Solo Invitational Competition is scheduled to be held in Hangzhou in August."
 date: 2015-06-27
 bilingual: true
 ---

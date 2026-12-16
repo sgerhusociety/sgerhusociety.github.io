@@ -2,6 +2,8 @@
 layout: post
 title: "Music Tapas"
 title_en: "Music Tapas"
+excerpt: "新加坡二胡学会应新加坡华乐团之邀，于8月4日和5日晚，在华族文化中心参与了MUSIC TAPAS的演出。演出获得了现场观众的热烈欢呼。"
+excerpt_en: "At the invitation of the Singapore Chinese Orchestra, the Singapore Erhu Society took part in the Music Tapas performances at the Chinese Cultural Centre on the evenings of 4 and 5 August. The performances received enthusiastic cheers from the audience."
 date: 2023-08-05
 bilingual: true
 ---

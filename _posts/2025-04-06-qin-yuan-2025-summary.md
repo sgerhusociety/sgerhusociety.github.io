@@ -2,6 +2,8 @@
 layout: post
 title: "《琴缘2025》音乐会"
 title_en: "Qin Yuan 2025 Concert Review"
+excerpt: "新加坡二胡学会很荣幸再次受到Our Tampines Hub邀请，于4月6日成功举办《琴缘2025》。Festive Arts Theatre座无虚席，《音乐的回响：经典传承与流行共鸣》将传统与创意完美结合，带来了一场引人入胜的声音与文化盛宴！"
+excerpt_en: "The Singapore Erhu Society was honored to be invited once again by Our Tampines Hub to successfully host \"Qin Yuan 2025\" on April 6."
 date: 2025-04-06
 bilingual: true
 ---

@@ -2,6 +2,8 @@
 layout: post
 title: "【观后感】新加坡二胡学会30周年音乐会：琴韵悠长处 薪火正当时"
 title_en: "Three Decades of Erhu Resonance: 30th Anniversary Concert Review"
+excerpt: "非常欣慰在年终之际能出席新加坡二胡学会成立30周年音乐会\"琴韵三十载·薪火传新声\"。晚会节目富有张力，曲目贯穿古今，从经典名曲到现代创作，再到扎根本土的作品，别具韵味。演奏形式从独奏、重奏、再到大齐奏，充分彰显胡琴音乐的无限魅力。"
+excerpt_en: "I was delighted to attend the Singapore Erhu Society's 30th anniversary concert \"Three Decades of Erhu Resonance: A New Voice Lights the Flame\" at year's end."
 date: 2025-12-24
 bilingual: true
 ---

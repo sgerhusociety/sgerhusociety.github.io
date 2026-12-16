@@ -2,6 +2,8 @@
 layout: post
 title: "王啸首登狮城舞台 为古老二胡开辟现代新声"
 title_en: "Wang Xiao Debuts on the Singapore Stage: A Modern New Voice for the Ancient Erhu"
+excerpt: "备受瞩目的中国青年二胡演奏家王啸，用琴弓在传统与现代之间开辟新天地。她既在舞台上传承演绎秦派韵味，也大胆尝试现代声响实验，与此同时致力推动二胡教育创新，让年轻一代通过熟悉的旋律亲近这件古老乐器。下个月她将首次登上狮城舞台，在二胡学会30周年音乐会上献艺。"
+excerpt_en: "Wang Xiao, a young teacher at the China Conservatory of Music and winner of the 2019 China Music Golden Bell Award, is one of the most striking young erhu performers today."
 date: 2025-11-19
 bilingual: true
 ---

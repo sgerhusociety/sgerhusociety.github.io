@@ -2,6 +2,8 @@
 layout: post
 title: "《琴韵三十载·薪火传新声》新加坡二胡学会成立三十周年音乐会"
 title_en: "Three Decades of Erhu Resonance: 30th Anniversary Concert"
+excerpt: "12月21日晚，《琴韵三十载·薪火传新声》新加坡二胡学会成立三十周年音乐会在新加坡艺术学院SOTA音乐厅圆满举行。"
+excerpt_en: "On the evening of 21 December, the \"Three Decades of Erhu Resonance: A New Voice Lights the Flame\" concert marking the Singapore Erhu Society's 30th anniversary was held successfully at the SOTA Concert Hall."
 date: 2025-12-22
 bilingual: true
 ---

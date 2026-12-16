@@ -2,6 +2,8 @@
 layout: post
 title: "“二胡现代曲目中的风格性”讲座预告"
 title_en: "Seminar Preview: Character and Stylistic Features in Modern Erhu Repertoire"
+excerpt: "6月23号周日晚上，我们非常荣幸地邀请到程琛来主讲：“二胡现代曲目中的风格性”。她将与我们分享她对于二胡现代曲目风格的独到见解和深入研究。这将是一次难得的学习机会，不仅能够拓展我们对二胡音乐的认知，还能够深入探讨现代曲目的风格特点和演奏技巧。"
+excerpt_en: "On Sunday evening, 23 June, we are honoured to invite Cheng Chen to speak on \"Character and Stylistic Features in Modern Erhu Repertoire\". She will share her unique insights and in-depth research on the style of modern erhu pieces."
 date: 2024-06-19
 bilingual: true
 ---

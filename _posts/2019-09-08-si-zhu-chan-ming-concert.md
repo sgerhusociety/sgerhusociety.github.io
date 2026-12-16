@@ -2,6 +2,8 @@
 layout: post
 title: "《丝竹蝉鸣》音乐会精彩集锦"
 title_en: "Si Zhu Chan Ming Concert Highlights"
+excerpt: "《丝竹蝉鸣》音乐会取得了圆满成功！谢谢到场的各位观众，谢谢所有工作人员、演奏者和对音乐会做出贡献的各界人士！期待和大家在将来的活动中重聚！"
+excerpt_en: "The \"Si Zhu Chan Ming\" (Strings and Cicadas) concert was a great success! Thank you to all the audience, staff, performers and everyone from all walks of life who contributed to the concert!"
 date: 2019-09-08
 bilingual: true
 ---

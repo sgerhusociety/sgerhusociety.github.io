@@ -2,6 +2,8 @@
 layout: post
 title: "《琴缘2025》音乐会预告"
 title_en: "Qin Yuan 2025 Concert Announcement"
+excerpt: "新加坡二胡学会将于4月6日（星期日）晚上7点半举行“琴缘2025- 乐响今昔‘’演出，届时将通过二胡独奏、小合奏、口琴演奏及歌唱等形式，将东方传统音乐与现代元素融合，强调互动与情感传递，为观众带来一场触动心灵的演出。"
+excerpt_en: "Join us for Echoes of Music: Classical Heritage and Popular Resonance on 6 April, 7.30pm at Festive Arts Theatre! Brought to you by Er-Hu Society Singapore."
 date: 2025-03-24
 bilingual: true
 ---

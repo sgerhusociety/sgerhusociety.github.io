@@ -2,6 +2,8 @@
 layout: post
 title: "小型观摩会"
 title_en: "Small Sharing Session"
+excerpt: "二胡学会于3月10日举办了一场小规模的观摩会，旨在为会员提供展示自我、学习交流的机会，促进技艺提升。尽管规模较小，但活动内容丰富，生动展现了会员们多样化的才华和水平。"
+excerpt_en: "On 10 March, the Society held a small-scale sharing session, giving members a chance to showcase themselves, learn from one another, and improve their skills."
 date: 2024-03-23
 bilingual: true
 excerpt_separator: <!--more-->

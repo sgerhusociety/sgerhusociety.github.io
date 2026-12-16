@@ -2,6 +2,8 @@
 layout: post
 title: "义务演奏传递关怀：New Hope Community Services 新春慰问演出"
 title_en: "Caring Through Music: New Hope Community Services Lunar New Year Outreach"
+excerpt: "新加坡二胡学会在社区外展与康乐组的协调下，几位会员于2026年2月26日晚上7时30分前往 New Hope Community Services SRSF，为弱势群体义务演奏二胡，以活泼动感的乐曲为大家带来新年佳节的热闹与温馨。"
+excerpt_en: "Coordinated by the Society's Community Outreach and Recreation Group, several members visited New Hope Community Services SRSF on 26 February 2026 at 7:30 pm to give a free erhu performance for the disadvantaged, bringing the liveliness and"
 date: 2026-02-26
 bilingual: true
 ---

@@ -2,6 +2,8 @@
 layout: post
 title: "韩国大赛热身音乐会"
 title_en: "Korea Competition Warm-up Concert"
+excerpt: "一年一度的“华乐之韵”国际二胡大赛又来临了，到今年为止比赛已经举办到了第五届了，而这也是我们新加坡二胡学会的队伍第三次参加比赛。"
+excerpt_en: "The annual Huayun Zhi Yun International Erhu Competition is here again — this year it has reached its 5th edition, and it is the third time our Singapore Erhu Society team has taken part."
 date: 2016-03-05
 bilingual: true
 ---

@@ -2,6 +2,8 @@
 layout: post
 title: "二胡学会成立十周年：琴韵二胡音乐会"
 title_en: "Erhu Society 10th Anniversary: Qin Yun Erhu Concert"
+excerpt: "为庆祝新加坡二胡学会成立十周年，应新加坡二胡学会暨会长王方亮先生的邀请，2008年3月22日在新加坡人民会堂举办了“琴韵——传统与现代邓建栋、张尊连”专场二胡音乐会。"
+excerpt_en: "To celebrate the 10th anniversary of the Singapore Erhu Society, the \"Qin Yun — Tradition and Modernity: Deng Jiandong & Zhang Zunlian\" erhu concert was held at the Singapore City Hall on 22 March 2008, at the invitation of the society and"
 date: 2008-03-22
 bilingual: true
 ---

@@ -2,6 +2,8 @@
 layout: post
 title: "《琴缘》音乐会预告"
 title_en: "Qin Yuan Concert"
+excerpt: "点击获取更多音乐会讯息"
+excerpt_en: "Catch an Er Hu concert live at Festive Arts Theatre!"
 date: 2023-12-30
 bilingual: true
 excerpt_separator: <!--more-->

@@ -2,6 +2,8 @@
 layout: post
 title: "新中建交30年 两地二胡演奏家齐奏《光明行》"
 title_en: "30th Anniversary of Singapore-China Diplomatic Relations: Musicians Unite for 'March of Progress'"
+excerpt: "冬天已至，春天也不远了，这场冠病疫情的寒冬正在世界各地回暖。"
+excerpt_en: "Winter has come, but spring is not far behind — the winter of the pandemic is warming around the world."
 date: 2020-05-05
 bilingual: true
 ---

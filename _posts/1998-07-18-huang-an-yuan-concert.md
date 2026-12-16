@@ -2,6 +2,8 @@
 layout: post
 title: "黄安源父子胡琴音乐会"
 title_en: "Huang Anyuan & Son Huqin Concert"
+excerpt: "新加坡二胡学会将在本月19日晚上8点，在新加坡发展银行礼堂举行黄安源父子胡琴音乐会。"
+excerpt_en: "The Singapore Erhu Society will hold the Huang Anyuan & Son Huqin Concert on 19 July at 8 pm at the DBS Auditorium."
 date: 1998-07-18
 bilingual: true
 ---

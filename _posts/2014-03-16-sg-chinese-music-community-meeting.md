@@ -2,6 +2,8 @@
 layout: post
 title: "新加坡华乐总会举办成立大会"
 title_en: "Singapore Chinese Music Federation Holds Its Inauguration Ceremony"
+excerpt: "为发展华族文化，弘扬华族音乐艺术，新加坡华乐总会将于二零一四年三月十六日五点正假新加坡大会堂音乐厅举行成立大会及音乐会。特邀艺术、社区及青年部代部长兼通讯及新闻部高级政务部长黄循财先生担任主宾。"
+excerpt_en: "To develop Chinese culture and promote the Chinese music arts, the Singapore Chinese Music Federation will hold its inauguration ceremony and concert on 16 March 2014 at 5 pm in the concert hall of the Singapore City Hall."
 date: 2014-03-16
 bilingual: true
 ---

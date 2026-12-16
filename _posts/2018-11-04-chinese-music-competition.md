@@ -2,6 +2,8 @@
 layout: post
 title: "2018全国华乐比赛热身音乐会"
 title_en: "2018 National Chinese Music Competition Warm-up Concert"
+excerpt: "今晚新加坡二胡学会为即将参加两年一度全国华乐比赛的选手们举行了赛前的热身音乐会。我们很荣幸地请到了新加坡华乐团的高胡演奏家刘智乐老师和学会会长王方亮老师担任今晚汇报演出的评委。"
+excerpt_en: "Tonight the Singapore Erhu Society held a warm-up concert for contestants about to compete in the biennial National Chinese Music Competition."
 date: 2018-11-04
 bilingual: true
 ---

@@ -2,6 +2,8 @@
 layout: post
 title: "2015二胡学会春节团拜活动剪影"
 title_en: "2015 Erhu Society Chinese New Year Gathering Highlights"
+excerpt: "2015年3月1日，新加坡二胡学会举行了春节团拜活动兼新任执行委员会的交接仪式。"
+excerpt_en: "On 1 March 2015, the Singapore Erhu Society held its Chinese New Year gathering together with the handover ceremony for the new Executive Committee."
 date: 2015-03-01
 bilingual: true
 ---

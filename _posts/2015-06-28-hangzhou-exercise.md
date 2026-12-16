@@ -2,6 +2,8 @@
 layout: post
 title: "杭州热身小汇报"
 title_en: "Hangzhou Warm-up Showcase"
+excerpt: "中国浙江首届国际二胡邀请赛将于2015年8月8日到10日之间在杭州举行。新加坡二胡学会是本次大赛的主办单位之一，会长王方亮教授也受邀担任本次大赛的评委之一。"
+excerpt_en: "The First China Zhejiang International Erhu Invitational Competition will be held in Hangzhou from 8 to 10 August 2015."
 date: 2015-06-28
 bilingual: true
 ---

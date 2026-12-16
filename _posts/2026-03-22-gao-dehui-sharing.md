@@ -2,6 +2,8 @@
 layout: post
 title: "静心安乐：名誉会长高德慧先生分享会《静心·专注·拉二胡》"
 title_en: "Calm Mind and Focus: Sharing Session with Honorary President Mr Gao Dehui"
+excerpt: "我们非常荣幸邀请到二胡学会名誉会长高德慧先生，于本月22日主讲《静心·专注·拉二胡》分享会。高先生与大家分享了他在冥想（meditation）方面的体悟，并讲解如何将禅意融入日常生活之中。"
+excerpt_en: "We were honoured to invite Honorary President Mr Gao Dehui as the speaker for the sharing session \"Calm Mind, Focus, Playing the Erhu\" on the 22nd of this month."
 date: 2026-03-22
 bilingual: true
 ---

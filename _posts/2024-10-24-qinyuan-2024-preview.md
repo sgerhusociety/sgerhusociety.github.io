@@ -2,6 +2,8 @@
 layout: post
 title: "《琴缘2024》音乐会预告"
 title_en: "Qin Yuan 2024 Concert Preview"
+excerpt: "新加坡二胡学会的音乐会呈现二胡与古筝独奏、合奏及舞蹈，融合东方传统音乐与现代元素。"
+excerpt_en: "The Erhu Society concert features Erhu and Guzheng solos, ensembles, and dance, blending traditional Oriental music with modern elements."
 date: 2024-10-24
 bilingual: true
 ---

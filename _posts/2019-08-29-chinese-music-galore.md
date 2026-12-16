@@ -2,6 +2,8 @@
 layout: post
 title: "狮弦锣鼓闹双庆"
 title_en: "Lion String Drums Celebrate Double Jubilee"
+excerpt: "8月25日，新加坡二胡学会、淡滨尼联合宫华乐团、台中诗弦胡琴乐团联袂奉献了《狮弦锣鼓闹双庆》演出，庆祝新加坡54年华诞和新加坡开埠两百周年。"
+excerpt_en: "On 25 August, the Singapore Erhu Society, Tampines Chinese Temple Chinese Orchestra and Taichung Shixian Huqin Orchestra jointly presented the performance \"Lion String Drums Celebrate Double Jubilee\", celebrating Singapore's 54th National D"
 date: 2019-08-29
 bilingual: true
 ---

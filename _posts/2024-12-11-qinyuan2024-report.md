@@ -2,6 +2,8 @@
 layout: post
 title: '【艺评】创新呈现方式为二胡演奏增色——"琴缘2024"音乐会'
 title_en: "Innovative Presentation Adds Colour to Erhu Performance - Qin Yuan 2024"
+excerpt: "伴随着精湛的演绎，观众们时而驰骋在蒙古草原，时而泛舟于江南的小桥流水间，时而感受北方丰收的喜悦……一曲听毕，仿佛踏遍中国大江南北，直呼过瘾。"
+excerpt_en: "With exquisite performances, the audience galloped across the Mongolian grasslands, drifted among the small bridges and flowing waters of Jiangnan, and felt the joy of the northern harvest... After listening, it felt as though they had travelled across China, north and south."
 date: 2024-12-11
 bilingual: true
 ---

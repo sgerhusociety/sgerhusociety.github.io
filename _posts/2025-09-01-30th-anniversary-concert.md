@@ -2,6 +2,8 @@
 layout: post
 title: "《琴韵三十载 · 薪火传新声》二胡学会30周年音乐会预告"
 title_en: "Three Decades of Erhu Resonance: 30th Anniversary Concert Announcement"
+excerpt: "1995年11月17日，《联合早报》以 \"二胡学会首场音乐会\" 为题，记录下二胡学会在新加坡维多利亚音乐厅的首次亮相。"
+excerpt_en: "On 17 November 1995, Lianhe Zaobao recorded the Erhu Society's very first appearance at Singapore's Victoria Concert Hall under the headline \"Erhu Society Stages Debut Concert\"."
 date: 2025-09-01
 bilingual: true
 ---

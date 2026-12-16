@@ -2,6 +2,8 @@
 layout: post
 title: "2025新年聚会"
 title_en: "Lunar New Year Gathering"
+excerpt: "在这辞旧迎新的时刻，二胡学会向大家致以最真挚的新年祝福！感谢大家一年来的热情与支持，愿新的一年我们继续携手前行，共同传承和发扬二胡艺术。"
+excerpt_en: "At this time of bidding farewell to the old year and welcoming the new, the Erhu Society sends everyone its most sincere New Year blessings!"
 date: 2025-01-28
 bilingual: true
 ---

@@ -2,6 +2,8 @@
 layout: post
 title: "《情系狮城》音乐会"
 title_en: "Concert: Hearts Aflame for Lion City"
+excerpt: "周日7月9日，二胡学会主办的“王方亮 罗明 吹拉弹唱之情系狮城音乐会”在维多利亚音乐厅圆满落幕！"
+excerpt_en: "On Sunday, 9 July, the Society-hosted \"Wang Fang Liang & Luo Ming — Blowing, Bowing, Plucking and Singing: Hearts Aflame for Lion City\" concert concluded successfully at Victoria Theatre!"
 date: 2017-07-09
 bilingual: true
 ---

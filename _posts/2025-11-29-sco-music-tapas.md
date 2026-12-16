@@ -2,6 +2,8 @@
 layout: post
 title: "新加坡华乐团 Music Tapas 演出"
 title_en: "Music Tapas"
+excerpt: "新加坡二胡学会应新加坡华乐团（SCO）之邀，于11月29日参与了Music Tapas的演出活动。这是一场别开生面的音乐盛宴，为观众带来了精彩纷呈的华乐体验。"
+excerpt_en: "At the invitation of the Singapore Chinese Orchestra (SCO), the Singapore Erhu Society took part in the Music Tapas performance on 29 November. This unique musical feast brought audiences a rich and colourful Chinese orchestral experience."
 date: 2025-11-29
 bilingual: true
 ---

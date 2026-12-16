@@ -2,6 +2,8 @@
 layout: post
 title: "庆功宴：二胡学会音乐会后的欢聚"
 title_en: "Banquet: Gathering After the Erhu Society Concert"
+excerpt: "1月18日，二胡学会音乐会后的庆功宴，节目丰富，有余兴表演、游戏、美食和礼物。大家难得聚在一起，气氛热闹又开心。"
+excerpt_en: "On 18 January, the Society held a banquet after the concert, with a rich programme of encore performances, games, food and gifts. It was a rare chance for everyone to gather, and the atmosphere was lively and happy."
 date: 2026-01-18
 bilingual: true
 ---

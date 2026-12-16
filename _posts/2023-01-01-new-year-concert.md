@@ -2,6 +2,8 @@
 layout: post
 title: "2023新年音乐会"
 title_en: "2023 New Year Concert"
+excerpt: "零点的钟声已经响起，新加坡二胡学会在此祝大家新年快乐，合家美满。我们特别为您送上“新加坡二胡学会2023新年音乐会”。欢迎收看和转发。感谢大家对二胡学会一路以来的支持。新的一年里我们会继续为大家举办各种各样的活动。敬请期待！"
+excerpt_en: "As the clock strikes midnight, the Singapore Erhu Society wishes everyone a Happy New Year and happiness for the whole family. We specially present the \"Singapore Erhu Society 2023 New Year Concert\" for you. Please watch and share."
 date: 2023-01-01
 bilingual: true
 ---

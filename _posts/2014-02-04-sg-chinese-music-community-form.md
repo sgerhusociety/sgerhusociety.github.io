@@ -2,6 +2,8 @@
 layout: post
 title: "凝聚本地所有华乐力量 新加坡华乐总会成立"
 title_en: "Uniting All Local Chinese Music Forces: Singapore Chinese Music Federation Launched"
+excerpt: "集老中青、本土与新移民华乐音乐家，新加坡华乐总会正式成立，致力推动本地华乐发展，凝造有新加坡特色的华乐景观。"
+excerpt_en: "Bringing together Chinese music musicians of all ages — local and new immigrants — the Singapore Chinese Music Federation has been formally established, dedicated to promoting the development of local Chinese music and shaping a Chinese mus"
 date: 2014-02-04
 bilingual: true
 ---

@@ -2,6 +2,8 @@
 layout: post
 title: "《琴缘2024》音乐会"
 title_en: "Qin Yuan 2024 Concert"
+excerpt: "新加坡二胡学会很荣幸再次受到Our Tampines Hub邀请，于11月23日在OTH成功举办《琴缘2024》。音乐会节目丰富、创意满满，引得大家一致好评。"
+excerpt_en: "The Singapore Erhu Society is honoured to have been invited once again by Our Tampines Hub to present Qin Yuan 2024 on 23 November at OTH. The concert was rich and full of creativity, winning universal praise."
 date: 2024-11-30
 bilingual: true
 ---

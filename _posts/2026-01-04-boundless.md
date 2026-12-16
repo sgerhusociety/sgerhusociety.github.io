@@ -2,6 +2,8 @@
 layout: post
 title: "无界 Boundless：胡琴大合奏"
 title_en: "Boundless: Huqin Grand Ensemble"
+excerpt: "由副会长刘智乐老师编曲并指挥的《无界 Boundless》融合了马来民歌 Rasa Sayang、爱国歌曲 Count on Me Singapore、泰米尔语歌曲 Munnaeru Vaalibaa，以及中国民歌《小河淌水》。"
+excerpt_en: "Boundless, arranged and conducted by Vice-President Mr Liu Zhile, blends the Malay folk song Rasa Sayang, the patriotic song Count on Me Singapore, the Tamil song Munnaeru Vaalibaa, and the Chinese folk song \"Little River Flows\"."
 date: 2026-01-04
 bilingual: true
 ---

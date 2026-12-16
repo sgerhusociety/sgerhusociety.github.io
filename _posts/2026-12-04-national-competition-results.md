@@ -2,6 +2,8 @@
 layout: post
 title: "喜报｜本会小会员在全国及新加坡华乐比赛中勇夺佳绩"
 title_en: "National Chinese Music Competition Results"
+excerpt: "热烈祝贺本会小会员在全国华乐比赛中脱颖而出，勇夺佳绩！"
+excerpt_en: "Congratulations to our young members for standing out in the National Chinese Music Competition and winning fine results!"
 date: 2026-12-04
 bilingual: true
 ---

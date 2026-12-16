@@ -2,6 +2,8 @@
 layout: post
 title: "新加坡莱佛士音乐学院与二胡学会联办“王啸二胡大师班及讲座”"
 title_en: "Wang Xiao Erhu Masterclass and Lecture"
+excerpt: "感谢新加坡莱佛士音乐学院与二胡学会联办“王啸二胡大师班及讲座”，为本会三十周年庆典系列活动增添光彩。"
+excerpt_en: "We thank Raffles Music Academy and the Singapore Erhu Society for co-organising the \"Wang Xiao Erhu Masterclass and Lecture\", which added a sparkle to the Society's 30th anniversary celebrations."
 date: 2025-12-20
 bilingual: true
 ---

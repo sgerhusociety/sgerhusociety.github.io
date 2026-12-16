@@ -2,6 +2,8 @@
 layout: post
 title: "《琴缘》音乐会圆满成功"
 title_en: "Qin Yuan Concert a Great Success"
+excerpt: "琴缘-2023, 在经过执委们八个月来的辛勤筹备， 几位老师们耐心的指导、以及同学们的努力排练。 终于在30/12/2023圆满演出成功、座无虚席。我们做到了！"
+excerpt_en: "Qin Yuan 2023 — after eight months of diligent preparation by the executive committee, the patient guidance of several teachers, and the students' hard work in rehearsal — was successfully staged on 30/12/2023 to a full house. We did it!"
 date: 2024-01-10
 bilingual: true
 ---

@@ -2,6 +2,8 @@
 layout: post
 title: "二胡重奏讲座：一起拉，一起玩"
 title_en: "Erhu Ensemble Lecture: Play Together, Have Fun"
+excerpt: "2026年5月31日，新加坡二胡学会举办了一场以“一起拉，一起玩”为主题的二胡重奏讲座。本次讲座由程琛老师主讲，主要介绍二胡重奏的基本概念，以及在合奏中如何互相聆听和配合。"
+excerpt_en: "On 31 May 2026, the Singapore Erhu Society held an erhu ensemble lecture themed \"Play Together, Have Fun\"."
 date: 2026-05-31
 bilingual: true
 ---
