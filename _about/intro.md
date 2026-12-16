@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 学会简介
+title_en: Society Introduction
 bilingual: true
 ---
 {% include lang-toggle.html %}

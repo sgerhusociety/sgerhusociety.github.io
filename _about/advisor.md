@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 学会顾问
+title_en: Society Advisors
 bilingual: true
 ---
 {% include lang-toggle.html %}

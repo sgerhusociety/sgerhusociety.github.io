@@ -33,7 +33,7 @@ bilingual: true
                     📌
                 {% endif %}
             </div>
-            <h3>{{ about.title }}</h3>
+            <h3><span data-lang="zh">{{ about.title }}</span><span data-lang="en" hidden>{{ about.title_en | default: about.title }}</span></h3>
             <div class="about-card-description">
                 {% if about.title contains '简介' and about.title contains '学会' %}
                     <span data-lang="zh">了解二胡学会的成立历史与发展</span>

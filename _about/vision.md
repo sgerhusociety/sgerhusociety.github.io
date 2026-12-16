@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 学会宗旨
+title_en: Society Objectives
 bilingual: true
 ---
 {% include lang-toggle.html %}

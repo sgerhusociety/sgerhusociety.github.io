@@ -3,26 +3,40 @@
 </div>
 <script>
     (function () {
-        var btn = document.getElementById('langToggle');
-        if (!btn) return;
         var KEY = 'sgh-lang';
+        function savedLang() {
+            try { return localStorage.getItem(KEY) === 'en' ? 'en' : 'zh'; } catch (e) { return 'zh'; }
+        }
         function apply(lang) {
             document.querySelectorAll('[data-lang]').forEach(function (el) {
                 el.hidden = el.getAttribute('data-lang') !== lang;
             });
-            var en = lang === 'en';
-            btn.setAttribute('aria-pressed', en ? 'true' : 'false');
-            btn.textContent = en ? '中文' : 'English';
-            document.documentElement.lang = en ? 'en' : 'zh-CN';
+            var btn = document.getElementById('langToggle');
+            if (btn) {
+                var en = lang === 'en';
+                btn.setAttribute('aria-pressed', en ? 'true' : 'false');
+                btn.textContent = en ? '中文' : 'English';
+            }
+            document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+            document.documentElement.setAttribute('data-lang', lang);
             var base = document.title.replace(/^(关于我们|About Us) \| /, '');
-            document.title = (en ? 'About Us | ' : '关于我们 | ') + base;
+            document.title = (lang === 'en' ? 'About Us | ' : '关于我们 | ') + base;
             try { localStorage.setItem(KEY, lang); } catch (e) {}
         }
-        var saved = 'zh';
-        try { saved = localStorage.getItem(KEY) || 'zh'; } catch (e) {}
-        apply(saved === 'en' ? 'en' : 'zh');
-        btn.addEventListener('click', function () {
-            apply(btn.getAttribute('aria-pressed') === 'true' ? 'zh' : 'en');
-        });
+        // Apply saved preference once the DOM is parsed. The include sits mid-body
+        // (before page content), so an immediate querySelectorAll would miss later
+        // blocks — that was the root cause of the saved preference not applying on load.
+        function init() {
+            apply(savedLang());
+            var btn = document.getElementById('langToggle');
+            if (btn) btn.addEventListener('click', function () {
+                apply(btn.getAttribute('aria-pressed') === 'true' ? 'zh' : 'en');
+            });
+        }
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
     })();
 </script>

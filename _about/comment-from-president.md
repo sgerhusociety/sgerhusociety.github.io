@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 会长的话
+title_en: Message from the President
 bilingual: true
 ---
 {% include lang-toggle.html %}

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 执委
+title_en: Executive Committee
 bilingual: true
 ---
 {% include lang-toggle.html %}

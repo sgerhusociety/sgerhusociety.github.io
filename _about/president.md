@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 会长简介
+title_en: President's Profile
 bilingual: true
 ---
 {% include lang-toggle.html %}

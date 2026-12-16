@@ -81,6 +81,19 @@
 			<link rel="stylesheet" href="/assets/css/styles.css">
 		    {% feed_meta %}
     		{% seo %}
+		{% if page.bilingual %}
+		<script>
+			// No-flash: apply saved language before body renders (key sgh-lang, default zh).
+			(function () {
+				try {
+					var lang = localStorage.getItem('sgh-lang') === 'en' ? 'en' : 'zh';
+					var el = document.documentElement;
+					el.setAttribute('data-lang', lang);
+					el.lang = lang === 'en' ? 'en' : 'zh-CN';
+				} catch (e) {}
+			})();
+		</script>
+		{% endif %}
 		</head>
 		<body>
 			<!-- Skip Navigation Link for Accessibility -->
