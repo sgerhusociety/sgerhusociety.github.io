@@ -6,7 +6,8 @@ bilingual: true
 ---
 {% include lang-toggle.html %}
 
-## 学会宗旨
+<h2 data-lang="zh">学会宗旨</h2>
+<h2 data-lang="en" hidden>Society Objectives</h2>
 
 <p lang="zh" data-lang="zh">新加坡二胡学会的成立有着其深远的历史意义和现实意义， 近而也起到弘扬华族文化和普及， 推广华族乐器的作用。</p>
 <p lang="en" data-lang="en" hidden>The founding of the Singapore Erhu Society carries profound historical and contemporary significance, serving to promote Chinese culture and to popularise Chinese musical instruments.</p>

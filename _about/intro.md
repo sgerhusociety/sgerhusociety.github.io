@@ -6,12 +6,14 @@ bilingual: true
 ---
 {% include lang-toggle.html %}
 
-## 学会简介
+<h2 data-lang="zh">学会简介</h2>
+<h2 data-lang="en" hidden>Society Introduction</h2>
 
 <p lang="zh" data-lang="zh">新加坡二胡学会成立于1995年11月17日， 至今阵容日益壮大， 成员来自各年龄层和不同的背景。 二胡学会一直积极组织各种活动， 致力于推动本地的华族音乐。</p>
 <p lang="en" data-lang="en" hidden>The Singapore Erhu Society was founded on 17 November 1995. Its ranks have grown steadily ever since, with members from all age groups and diverse backgrounds. The Society has consistently organised a wide variety of activities, dedicated to promoting local Chinese music.</p>
 
-### 我们的历史
+<h3 data-lang="zh">我们的历史</h3>
+<h3 data-lang="en" hidden>Our History</h3>
 
 <p lang="zh" data-lang="zh">新加坡二胡学会自1995年成立以来，已走过三十个春秋。从最初的几位二胡爱好者，发展到今天拥有百余名会员的专业学会。我们见证了本地二胡艺术的蓬勃发展，也为推广华族音乐文化做出了积极贡献。</p>
 <p lang="en" data-lang="en" hidden>Since its founding in 1995, the Singapore Erhu Society has completed thirty years. From a few initial erhu enthusiasts, it has grown into a professional society with over one hundred members. We have witnessed the vigorous development of local erhu art and made positive contributions to promoting Chinese music culture.</p>
@@ -19,7 +21,8 @@ bilingual: true
 <p lang="zh" data-lang="zh">三十年来，学会举办了无数场音乐会、讲座和交流活动，培养了一批又一批优秀的二胡演奏者。我们的足迹遍布新加坡各地，从社区活动中心到国家级音乐厅，将二胡的美妙音色传递给更多的人。</p>
 <p lang="en" data-lang="en" hidden>Over the past thirty years, the Society has held countless concerts, lectures and exchange events, nurturing generation after generation of outstanding erhu performers. Our footprint spans Singapore — from community activity centres to national concert halls — sharing the beautiful sound of the erhu with more people.</p>
 
-### 我们的使命
+<h3 data-lang="zh">我们的使命</h3>
+<h3 data-lang="en" hidden>Our Mission</h3>
 
 <p lang="zh" data-lang="zh">新加坡二胡学会致力于：</p>
 <p lang="en" data-lang="en" hidden>The Singapore Erhu Society is committed to:</p>
@@ -35,7 +38,8 @@ bilingual: true
 <li data-lang="en" lang="en" hidden><strong>Passing on a cultural heritage</strong>: protecting and developing erhu art so that this precious heritage is handed down through the generations</li>
 </ul>
 
-### 主要活动
+<h3 data-lang="zh">主要活动</h3>
+<h3 data-lang="en" hidden>Main Activities</h3>
 
 <p lang="zh" data-lang="zh">学会每年举办丰富多彩的活动，包括：</p>
 <p lang="en" data-lang="en" hidden>The Society holds a rich programme of activities every year, including:</p>
@@ -70,7 +74,8 @@ Active participation in community cultural events, performing at nursing homes, 
 <p lang="en" data-lang="en" hidden><strong>International exchange</strong><br>
 Building ties with music groups in China, South Korea, Malaysia and other countries, organising members' visits abroad and broadening international horizons.</p>
 
-### 加入我们
+<h3 data-lang="zh">加入我们</h3>
+<h3 data-lang="en" hidden>Join Us</h3>
 
 <p lang="zh" data-lang="zh">无论您是二胡初学者，还是资深演奏者，我们都欢迎您的加入。在这里，您将找到志同道合的朋友，获得专业的指导，共同享受音乐带来的快乐。</p>
 <p lang="en" data-lang="en" hidden>Whether you are a complete beginner or an experienced performer, we welcome you to join. Here you will find like-minded friends, receive professional guidance, and share the joy that music brings.</p>

@@ -6,7 +6,8 @@ bilingual: true
 ---
 {% include lang-toggle.html %}
 
-## 执委
+<h2 data-lang="zh">执委</h2>
+<h2 data-lang="en" hidden>Executive Committee</h2>
 
 {% include center-caption-image.html src="/files/committee/1.jpg" maxWidth="70%" %}
 

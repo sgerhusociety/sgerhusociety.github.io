@@ -6,7 +6,8 @@ bilingual: true
 ---
 {% include lang-toggle.html %}
 
-## 会长的话
+<h2 data-lang="zh">会长的话</h2>
+<h2 data-lang="en" hidden>Message from the President</h2>
 
 <p lang="zh" data-lang="zh">在华乐百花园中，二胡算是一个年轻的乐器。它虽然没有古琴三千多年“高山流水觅知音”的历史，但却是华族乐器之中最普及，变化发展最快的乐器。自唐宋时期的“奚琴”到明清时期的“胡琴”，如今的二胡在经过了一千多年的进化之后，从一件游离在街边茶馆的“叫花子乐器”变成了各大音乐院校一门专业的学科，更是登上了大雅之堂。自20世纪初，刘天华先生在创作和演奏方面不断的改革与创新奠定了现代二胡艺术的基础以来，经过一代代的音乐工作者的努力，二胡艺术已经传播到了世界的各个角落。</p>
 <p lang="en" data-lang="en" hidden>Among the many flowers of Chinese music, the erhu is considered a young instrument. Although it does not have the guqin's more than three thousand years of history — of "high mountains and flowing water in search of a kindred soul" — it is the most widespread and fastest-changing and -developing of the Chinese instruments. From the "xiqin" of the Tang and Song dynasties to the "huqin" of the Ming and Qing dynasties, the erhu today has, after more than a thousand years of evolution, gone from a "beggar's instrument" lingering in roadside teahouses to a professional discipline in major music academies, and has ascended to the grand hall. Ever since Mr. Liu Tian Hua laid the foundation of modern erhu art through continuous reform and innovation in composition and performance in the early 20th century, the art of the erhu has spread to every corner of the world through the efforts of generations of musicians.</p>
