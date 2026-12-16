@@ -8,7 +8,10 @@
             try { return localStorage.getItem(KEY) === 'en' ? 'en' : 'zh'; } catch (e) { return 'zh'; }
         }
         function apply(lang) {
-            document.querySelectorAll('[data-lang]').forEach(function (el) {
+            // Scope to main content: an unscoped '[data-lang]' also matches <html>
+            // (the no-flash head script sets data-lang on it), and hiding <html>
+            // blanks the whole page.
+            document.querySelectorAll('main [data-lang]').forEach(function (el) {
                 el.hidden = el.getAttribute('data-lang') !== lang;
             });
             var btn = document.getElementById('langToggle');
