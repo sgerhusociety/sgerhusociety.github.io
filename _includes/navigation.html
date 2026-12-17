@@ -1,6 +1,6 @@
 <nav role="navigation" aria-label="主导航 Main navigation">
+    <div class="lang-toggle-nav">{% include lang-toggle.html %}</div>
     <ul>
-        <li class="lang-toggle-nav">{% include lang-toggle.html %}</li>
          {% for item in site.data.navigation %}
             <li>
                 <a href="{{ item.link }}"
