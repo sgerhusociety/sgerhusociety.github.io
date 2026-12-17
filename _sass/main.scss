@@ -1666,6 +1666,8 @@ hr[style*="border-width:2px"] {
     nav ul {
         gap: 3px;
         padding: 4px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
     
     nav ul li a {
@@ -1729,16 +1731,20 @@ hr[style*="border-width:2px"] {
     }
 }
 
-/* Language toggle (bilingual pages) — sits at the far right end of the nav bar,
-   outside the centred menu list (nav is position:relative; button absolutely
-   positioned so the menu stays centred and unshifted). */
+/* Language toggle (bilingual pages) — sits in a slim top utility bar above the
+   logo/header image. The bar is static (scrolls away with the page); the nav bar
+   below it remains the sticky element, so the menu stays centred and unshifted. */
 
-.lang-toggle-nav {
-    position: absolute;
-    right: 1rem;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 1;
+.lang-utility-bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 6px 12px;
+    box-sizing: border-box;
+    background: #faf6f0; /* matches body background — a light neutral, not a coloured bar */
 }
 
 .lang-toggle-wrap {
