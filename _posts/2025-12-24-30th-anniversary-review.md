@@ -18,7 +18,6 @@ bilingual: true
 
 {% include youtubePlayer.html id="DpWTjO75Sy0" %}
 为音乐会掀开序幕的是由二胡学会会长王方亮所编的《名曲联奏》。联奏串烧多首耳熟能详的二胡名曲，从《战马奔腾》《奔驰在千里草原》《拉骆驼》《江南春色》到《赛马》，把观众带到中国大江南北。可能为方便练习和演出，不用劳动乐队而选择由MIDI伴奏，如能加入钢琴或小乐队伴奏将更臻完美。
-Opening the concert was the "Medley of Famous Pieces" arranged by Society president Wang Fangliang. The medley串烧ed several well-known erhu masterpieces — from "War Horse Galloping", "Galloping Across the Thousand-Li Grassland", "Leading the Camels", "Jiangnan Spring" to "Horse Racing" — taking audiences across China. Possibly for ease of practice and performance, MIDI accompaniment was chosen instead of a live band; adding piano or a small ensemble would have made it even more perfect.
 
 ### 琴童齐奏展现风采
 
@@ -71,6 +70,8 @@ The performers ranged from Wang Xiao — today's leading erhu player and Golden 
 ### "Medley of Famous Pieces" Opens the Musical Journey
 
 {% include youtubePlayer.html id="DpWTjO75Sy0" %}
+
+Opening the concert was the "Medley of Famous Pieces" arranged by Society president Wang Fangliang. The medley wove together several well-known erhu masterpieces — from "War Horse Galloping", "Galloping Across the Thousand-Li Grassland", "Leading the Camels", "Jiangnan Spring" to "Horse Racing" — taking audiences across China. Possibly for ease of practice and performance, MIDI accompaniment was chosen instead of a live band; adding piano or a small ensemble would have made it even more perfect.
 
 ### Young Players Shine in Unison Performance
 
