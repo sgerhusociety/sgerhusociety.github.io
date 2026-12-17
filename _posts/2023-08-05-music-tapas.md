@@ -10,7 +10,7 @@ bilingual: true
 <div data-lang="zh" lang="zh">
 {% include center-caption-image.html src="/files/2023-08-music-tapas/1.jpg" caption="Music Tapas演出" %}
 
-新加坡二胡学会应新加坡华乐团之邀，于8月4日和5日晚，在华族文化中心参与了MUSIC TAPAS的演出。演出获得了现场观众的热烈欢呼。
+新加坡二胡学会应新加坡华乐团之邀，于8月4日和5日晚，在华族文化中心参与了MUSIC TAPAS的演出。演出获得了现场观众的热烈欢呼。作曲：刘天华。
 <!--more-->
 </div>
 <div data-lang="en" lang="en" hidden>
