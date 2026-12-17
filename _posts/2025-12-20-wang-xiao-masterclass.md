@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "µû░σèáσ¥íΦÄ▒Σ╜¢σú½Θƒ│Σ╣Éσ¡ªΘÖóΣ╕ÄΣ║îΦâíσ¡ªΣ╝ÜΦüöσè₧ΓÇ£τÄïσò╕Σ║îΦâíσñºσ╕êτÅ¡σÅèΦ«▓σ║ºΓÇ¥"
+title: "新加坡莱佛士音乐学院与二胡学会联办“王啸二胡大师班及讲座”"
 title_en: "Wang Xiao Erhu Masterclass and Lecture"
-excerpt: "µäƒΦ░óµû░σèáσ¥íΦÄ▒Σ╜¢σú½Θƒ│Σ╣Éσ¡ªΘÖóΣ╕ÄΣ║îΦâíσ¡ªΣ╝ÜΦüöσè₧ΓÇ£τÄïσò╕Σ║îΦâíσñºσ╕êτÅ¡σÅèΦ«▓σ║ºΓÇ¥∩╝îΣ╕║µ£¼Σ╝ÜΣ╕ëσìüσæ¿σ╣┤σ║åσà╕τ│╗σêùµ┤╗σè¿σó₧µ╖╗σàëσ╜⌐πÇé"
+excerpt: "感谢新加坡莱佛士音乐学院与二胡学会联办“王啸二胡大师班及讲座”，为本会三十周年庆典系列活动增添光彩。"
 excerpt_en: "We thank Raffles Music Academy and the Singapore Erhu Society for co-organising the \"Wang Xiao Erhu Masterclass and Lecture\", which added a sparkle to the Society's 30th anniversary celebrations."
 date: 2025-12-20
 bilingual: true
@@ -13,13 +13,13 @@ bilingual: true
 {% include center-caption-image.html src="/files/2025-12-20-wang-xiao-masterclass/3.jpg" maxWidth="70%" %}
 </div>
 <div data-lang="en" lang="en" hidden>
-µäƒΦ░óµû░σèáσ¥íΦÄ▒Σ╜¢σú½Θƒ│Σ╣Éσ¡ªΘÖóΣ╕ÄΣ║îΦâíσ¡ªΣ╝ÜΦüöσè₧ΓÇ£τÄïσò╕Σ║îΦâíσñºσ╕êτÅ¡σÅèΦ«▓σ║ºΓÇ¥∩╝îΣ╕║µ£¼Σ╝ÜΣ╕ëσìüσæ¿σ╣┤σ║åσà╕τ│╗σêùµ┤╗σè¿σó₧µ╖╗σàëσ╜⌐πÇé
+感谢新加坡莱佛士音乐学院与二胡学会联办“王啸二胡大师班及讲座”，为本会三十周年庆典系列活动增添光彩。
 We thank Raffles Music Academy and the Singapore Erhu Society for co-organising the "Wang Xiao Erhu Masterclass and Lecture", which added a sparkle to the Society's 30th anniversary celebrations.
 
-2025σ╣┤12µ£ê20µùÑ∩╝îτÄïσò╕ΦÇüσ╕êΣ╕║σ¡ªΘÖóσÉîσ¡ªΘ▓üΦêÆσ⌐òΣ╕Äτ┐üσ╗║τÜôΦ┐¢ΦíîτÄ░σ£║τñ║ΦîâΣ╕Äµîçσ»╝∩╝îσêåΣ║½σ«¥Φ┤╡τÜäµÅëσ╝ªµèÇσ╖ºσÅèσåàσñûσ╝ªµ╝öσÑÅσ┐âσ╛ùπÇé
+2025年12月20日，王啸老师为学院同学鲁舒婕与翁建皓进行现场示范与指导，分享宝贵的揉弦技巧及内外弦演奏心得。
 On 20 December 2025, Teacher Wang Xiao gave live demonstrations and guidance to academy students Lu Shujie and Weng Jianhao, sharing invaluable vibrato techniques and insights on bowing the inner and outer strings.
 
-µäƒµü⌐τÄïσò╕ΦÇüσ╕êΣ╕ìσÉ¥Φ╡ÉµòÖ∩╝îΦ«⌐σñºσ«╢µö╢ΦÄ╖µ╗íµ╗íπÇüσÅùτ¢èΦë»σñÜπÇé
+感恩王啸老师不吝赐教，让大家收获满满、受益良多。
 We are grateful to Teacher Wang Xiao for generously sharing her expertise, which was a rewarding and enriching experience for everyone.
 
 {% include center-caption-image.html src="/files/2025-12-20-wang-xiao-masterclass/1.jpg" maxWidth="70%" %}

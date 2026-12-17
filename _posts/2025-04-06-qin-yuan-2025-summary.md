@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "πÇèτÉ┤τ╝ÿ2025πÇïΘƒ│Σ╣ÉΣ╝Ü"
+title: "《琴缘2025》音乐会"
 title_en: "Qin Yuan 2025 Concert Review"
-excerpt: "µû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Üσ╛êΦìúσ╣╕σåìµ¼íσÅùσê░Our Tampines HubΘéÇΦ»╖∩╝îΣ║Ä4µ£ê6µùÑµêÉσèƒΣ╕╛σè₧πÇèτÉ┤τ╝ÿ2025πÇïπÇéFestive Arts Theatreσ║ºµùáΦÖÜσ╕¡∩╝îπÇèΘƒ│Σ╣ÉτÜäσ¢₧σôì∩╝Üτ╗Åσà╕Σ╝áµë┐Σ╕Äµ╡üΦíîσà▒Θ╕úπÇïσ░åΣ╝áτ╗ƒΣ╕Äσê¢µäÅσ«îτ╛Äτ╗ôσÉê∩╝îσ╕ªµ¥ÑΣ║åΣ╕Çσ£║σ╝òΣ║║σàÑΦâ£τÜäσú░Θƒ│Σ╕Äµûçσîûτ¢¢σ«┤∩╝ü"
+excerpt: "新加坡二胡学会很荣幸再次受到Our Tampines Hub邀请，于4月6日成功举办《琴缘2025》。Festive Arts Theatre座无虚席，《音乐的回响：经典传承与流行共鸣》将传统与创意完美结合，带来了一场引人入胜的声音与文化盛宴！"
 excerpt_en: "The Singapore Erhu Society was honored to be invited once again by Our Tampines Hub to successfully host \"Qin Yuan 2025\" on April 6."
 date: 2025-04-06
 bilingual: true
@@ -25,20 +25,20 @@ bilingual: true
 </div>
 <div data-lang="en" lang="en" hidden>
 {% include center-caption-image.html src="/files/2025-qin-yuan-concert/4.jpg" %}
-µû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Üσ╛êΦìúσ╣╕σåìµ¼íσÅùσê░Our Tampines HubΘéÇΦ»╖∩╝îΣ║Ä4µ£ê6µùÑµêÉσèƒΣ╕╛σè₧πÇèτÉ┤τ╝ÿ2025πÇïπÇéFestive Arts Theatreσ║ºµùáΦÖÜσ╕¡∩╝îπÇèΘƒ│Σ╣ÉτÜäσ¢₧σôì∩╝Üτ╗Åσà╕Σ╝áµë┐Σ╕Äµ╡üΦíîσà▒Θ╕úπÇïσ░åΣ╝áτ╗ƒΣ╕Äσê¢µäÅσ«îτ╛Äτ╗ôσÉê∩╝îσ╕ªµ¥ÑΣ║åΣ╕Çσ£║σ╝òΣ║║σàÑΦâ£τÜäσú░Θƒ│Σ╕Äµûçσîûτ¢¢σ«┤∩╝üΓ£¿
+新加坡二胡学会很荣幸再次受到Our Tampines Hub邀请，于4月6日成功举办《琴缘2025》。Festive Arts Theatre座无虚席，《音乐的回响：经典传承与流行共鸣》将传统与创意完美结合，带来了一场引人入胜的声音与文化盛宴！✨
 <!--more-->
 
-ΦºéΣ╝ùµ¼úΦ╡Åσê░Σ║åΣ╕Çσ£║τü╡Θ¡éµ╖▒σñäτÜäΘƒ│Σ╣Éτ¢¢σ«┤∩╝îσîàµï¼σè¿Σ║║τÜäΣ║îΦâíτï¼σÑÅπÇüσààµ╗íµ┤╗σè¢τÜäσÉêσÑÅ∩╝îΣ╗ÑσÅèΣ╕ÄσÅúτÉ┤σÆîΣ║║σú░τÜäµâèΦë│Θªûσ║ªσÉêΣ╜£πÇé≡ƒÆ½≡ƒÄñ
+观众欣赏到了一场灵魂深处的音乐盛宴，包括动人的二胡独奏、充满活力的合奏，以及与口琴和人声的惊艳首度合作。💫🎤
 
-µäƒΦ░óOur Tampines HubµÅÉΣ╛¢Φ┐Öµ¼íµ£║Σ╝Ü∩╝îΣ╣ƒµäƒΦ░óΣ╗èµÖÜµëÇµ£ëσê░σ£║τÜäµ£ïσÅïΣ╗¼≡ƒÿè
+感谢Our Tampines Hub提供这次机会，也感谢今晚所有到场的朋友们😊
 
-µ£ƒσ╛àσåìµ¼íΣ╕Äσñºσ«╢τ¢╕Φºü∩╝ü
+期待再次与大家相见！
 
-The Singapore Erhu Society was honored to be invited once again by Our Tampines Hub to successfully host "Qin Yuan 2025" on April 6. The Festive Arts Theatre was packed, and "Echoes of Music: A Fusion of Tradition and Popular Resonance" perfectly combined tradition with creativity, delivering a captivating feast of sound and culture! Γ£¿
+The Singapore Erhu Society was honored to be invited once again by Our Tampines Hub to successfully host "Qin Yuan 2025" on April 6. The Festive Arts Theatre was packed, and "Echoes of Music: A Fusion of Tradition and Popular Resonance" perfectly combined tradition with creativity, delivering a captivating feast of sound and culture! ✨
 
-The audience enjoyed a soulful musical experience, including moving erhu solos, vibrant ensemble performances, and an impressive debut collaboration with harmonica and vocals. ≡ƒÆ½≡ƒÄñ
+The audience enjoyed a soulful musical experience, including moving erhu solos, vibrant ensemble performances, and an impressive debut collaboration with harmonica and vocals. 💫🎤
 
-We are grateful to Our Tampines Hub for this opportunity and to all the friends who joined us tonight. ≡ƒÿè
+We are grateful to Our Tampines Hub for this opportunity and to all the friends who joined us tonight. 😊
 
 Looking forward to seeing everyone again!
 

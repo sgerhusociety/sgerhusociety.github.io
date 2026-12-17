@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "µäƒµü⌐τê╢µ»ìΦèéµ╝öσç║∩╝ÜµäƒΦ░óΣ╜¢σàëσ▒▒ΘéÇΦ»╖"
+title: "感恩父母节演出：感谢佛光山邀请"
 title_en: "Gratitude to Parents Day Performance: Thanks to Buddha's Light International Association"
-excerpt: "µäƒΦ░óΣ╜¢σàëσ▒▒ΘéÇΦ»╖µû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Üσç║σ╕¡6µ£ê1µùÑτÜäΓÇ£µäƒµü⌐τê╢µ»ìΦèéΓÇ¥µ╝öσç║πÇé"
+excerpt: "感谢佛光山邀请新加坡二胡学会出席6月1日的“感恩父母节”演出。"
 excerpt_en: "Thank you to Buddha's Light International Association for inviting the Singapore Erhu Society to perform at the \"Gratitude to Parents Day\" concert on 1 June."
 date: 2026-06-01
 bilingual: true
@@ -11,10 +11,10 @@ bilingual: true
 {% include center-caption-image.html src="/files/2026-06-01-fo-guang-shan/1.jpg" maxWidth="70%" %}
 </div>
 <div data-lang="en" lang="en" hidden>
-µäƒΦ░óΣ╜¢σàëσ▒▒ΘéÇΦ»╖µû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Üσç║σ╕¡6µ£ê1µùÑτÜäΓÇ£µäƒµü⌐τê╢µ»ìΦèéΓÇ¥µ╝öσç║πÇé
+感谢佛光山邀请新加坡二胡学会出席6月1日的“感恩父母节”演出。
 Thank you to Buddha's Light International Association for inviting the Singapore Erhu Society to perform at the "Gratitude to Parents Day" concert on 1 June.
 
-µ¡ñµ¼íτö▒σ¡ªΣ╝ÜσçáΣ╜ìΣ╗úΦí¿σÅéΣ╕Äµ╝öσç║∩╝îσñºσ«╢Θâ╜Θ¥₧σ╕╕τÅìµâ£Φ┐Öµ¼íµ£║Σ╝ÜπÇéµäƒµü⌐µ£ëΦ┐Öµá╖τÜäτ╝ÿσêå∩╝îΣ╣ƒσ╕îµ£¢µ£¬µ¥ÑΦâ╜τ╗ºτ╗¡µèèΣ║îΦâíΘƒ│Σ╣ÉσêåΣ║½τ╗Öµ¢┤σñÜΣ║║πÇé
+此次由学会几位代表参与演出，大家都非常珍惜这次机会。感恩有这样的缘分，也希望未来能继续把二胡音乐分享给更多人。
 Several Society representatives took part in this performance, and everyone greatly valued the opportunity. We are grateful for this connection and hope to continue sharing erhu music with more people in future.
 
 {% include center-caption-image.html src="/files/2026-06-01-fo-guang-shan/1.jpg" maxWidth="70%" %}
