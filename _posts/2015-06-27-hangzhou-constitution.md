@@ -159,7 +159,7 @@ bilingual: true
 
 ### 2015’中国浙江首届国际二胡独奏邀请赛组织委员会
 
-### 二零一五年一月
+### January 2015
 
 </div>
 <div data-lang="en" lang="en" hidden>

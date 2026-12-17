@@ -1,85 +1,91 @@
 ---
 layout: post
-title: "2023新年音乐会"
+title: "2023µû░σ╣┤Θƒ│Σ╣ÉΣ╝Ü"
 title_en: "2023 New Year Concert"
-excerpt: "零点的钟声已经响起，新加坡二胡学会在此祝大家新年快乐，合家美满。我们特别为您送上“新加坡二胡学会2023新年音乐会”。欢迎收看和转发。感谢大家对二胡学会一路以来的支持。新的一年里我们会继续为大家举办各种各样的活动。敬请期待！"
+excerpt: "Θ¢╢τé╣τÜäΘÆƒσú░σ╖▓τ╗ÅσôìΦ╡╖∩╝îµû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Üσ£¿µ¡ñτÑ¥σñºσ«╢µû░σ╣┤σ┐½Σ╣É∩╝îσÉêσ«╢τ╛Äµ╗íπÇéµêæΣ╗¼τë╣σê½Σ╕║µé¿ΘÇüΣ╕èΓÇ£µû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Ü2023µû░σ╣┤Θƒ│Σ╣ÉΣ╝ÜΓÇ¥πÇéµ¼óΦ┐Äµö╢τ£ïσÆîΦ╜¼σÅæπÇéµäƒΦ░óσñºσ«╢σ»╣Σ║îΦâíσ¡ªΣ╝ÜΣ╕ÇΦ╖»Σ╗Ñµ¥ÑτÜäµö»µîüπÇéµû░τÜäΣ╕Çσ╣┤ΘçîµêæΣ╗¼Σ╝Üτ╗ºτ╗¡Σ╕║σñºσ«╢Σ╕╛σè₧σÉäτºìσÉäµá╖τÜäµ┤╗σè¿πÇéµò¼Φ»╖µ£ƒσ╛à∩╝ü"
 excerpt_en: "As the clock strikes midnight, the Singapore Erhu Society wishes everyone a Happy New Year and happiness for the whole family. We specially present the \"Singapore Erhu Society 2023 New Year Concert\" for you. Please watch and share."
 date: 2023-01-01
 bilingual: true
 ---
+<div data-lang="zh" lang="zh">
 {% include youtubePlayer.html id="H_Y6TA3Iz4Q" %}
 
-零点的钟声已经响起，新加坡二胡学会在此祝大家新年快乐，合家美满。我们特别为您送上“新加坡二胡学会2023新年音乐会”。欢迎收看和转发。感谢大家对二胡学会一路以来的支持。新的一年里我们会继续为大家举办各种各样的活动。敬请期待！
+<!--more-->
+</div>
+<div data-lang="en" lang="en" hidden>
+{% include youtubePlayer.html id="H_Y6TA3Iz4Q" %}
+Θ¢╢τé╣τÜäΘÆƒσú░σ╖▓τ╗ÅσôìΦ╡╖∩╝îµû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Üσ£¿µ¡ñτÑ¥σñºσ«╢µû░σ╣┤σ┐½Σ╣É∩╝îσÉêσ«╢τ╛Äµ╗íπÇéµêæΣ╗¼τë╣σê½Σ╕║µé¿ΘÇüΣ╕èΓÇ£µû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Ü2023µû░σ╣┤Θƒ│Σ╣ÉΣ╝ÜΓÇ¥πÇéµ¼óΦ┐Äµö╢τ£ïσÆîΦ╜¼σÅæπÇéµäƒΦ░óσñºσ«╢σ»╣Σ║îΦâíσ¡ªΣ╝ÜΣ╕ÇΦ╖»Σ╗Ñµ¥ÑτÜäµö»µîüπÇéµû░τÜäΣ╕Çσ╣┤ΘçîµêæΣ╗¼Σ╝Üτ╗ºτ╗¡Σ╕║σñºσ«╢Σ╕╛σè₧σÉäτºìσÉäµá╖τÜäµ┤╗σè¿πÇéµò¼Φ»╖µ£ƒσ╛à∩╝ü
 As the clock strikes midnight, the Singapore Erhu Society wishes everyone a Happy New Year and happiness for the whole family. We specially present the "Singapore Erhu Society 2023 New Year Concert" for you. Please watch and share. Thank you for your continued support. In the new year we will continue to hold a wide variety of activities. Stay tuned!
 <!--more-->
 
-## 音乐会节目单
+## Θƒ│Σ╣ÉΣ╝ÜΦèéτ¢«σìò
 ## Concert Programme
 
-- 00:00 《2023新加坡二胡学会新年音乐会》
+- 00:00 πÇè2023µû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Üµû░σ╣┤Θƒ│Σ╣ÉΣ╝ÜπÇï
 - 00:00 "Singapore Erhu Society 2023 New Year Concert"
-- 01:17   二胡齐奏《光明行》
+- 01:17   Σ║îΦâíΘ╜ÉσÑÅπÇèσàëµÿÄΦíîπÇï
 - 01:17 Erhu ensemble: "March of Progress" (Composed by Liu Tianhua; Erhu leaders: Wang Fang Liang, Weng Feng Mei)
-  - 作曲：刘天华  
+  - Σ╜£µ¢▓∩╝Üσêÿσñ⌐σìÄ  
 - Composed by Liu Tianhua
-  - 二胡领奏：王方亮、翁凤玫
+  - Σ║îΦâíΘóåσÑÅ∩╝ÜτÄïµû╣Σ║«πÇüτ┐üσçñτÄ½
 - Erhu leaders: Wang Fang Liang, Weng Feng Mei
 
-- 05:58   二胡独奏《蒙风》
+- 05:58   Σ║îΦâíτï¼σÑÅπÇèΦÆÖΘúÄπÇï
 - 05:58 Erhu solo: "Meng Feng" (Composed by Gao Shaoqing; Erhu solo: Zhang Yun Hao)
-  - 作曲：高韶青  
+  - Σ╜£µ¢▓∩╝ÜΘ½ÿΘƒ╢Θ¥Æ  
 - Composed by Gao Shaoqing
-  - 二胡独奏：张云皓
+  - Σ║îΦâíτï¼σÑÅ∩╝Üσ╝áΣ║æτÜô
 - Erhu solo: Zhang Yun Hao
 
-- 13:06   二胡独奏《二泉映月》
+- 13:06   Σ║îΦâíτï¼σÑÅπÇèΣ║îµ│ëµÿáµ£êπÇï
 - 13:06 Erhu solo: "Moon Reflected in the Second Spring" (Composed by Hua Yanjun; Erhu solo: Qu Yongfang; Yangqin accompaniment: Lin Jiahan)
-  - 作曲：华彦钧
+  - Σ╜£µ¢▓∩╝ÜσìÄσ╜ªΘÆº
 - Composed by Hua Yanjun
-  - 二胡独奏：屈永芳
+  - Σ║îΦâíτï¼σÑÅ∩╝Üσ▒êµ░╕Φè│
 - Erhu solo: Qu Yongfang
-  - 扬琴伴奏：林佳瀚
+  - µë¼τÉ┤Σ╝┤σÑÅ∩╝Üµ₧ùΣ╜│τÇÜ
 - Yangqin accompaniment: Lin Jiahan
 
-- 20:25   二胡独奏《弹词弦韵》
+- 20:25   Σ║îΦâíτï¼σÑÅπÇèσ╝╣Φ»ìσ╝ªΘƒ╡πÇï
 - 20:25 Erhu solo: "Tanci Xian Yun" (Composed and performed by Liu Zhi Le; Piano accompaniment: Hu Zhongqin)
-  - 作曲：刘智乐
+  - Σ╜£µ¢▓∩╝ÜσêÿµÖ║Σ╣É
 - Composed by Liu Zhi Le
-  - 二胡独奏：刘智乐
+  - Σ║îΦâíτï¼σÑÅ∩╝ÜσêÿµÖ║Σ╣É
 - Erhu solo: Liu Zhi Le
-  - 钢琴伴奏：胡仲钦
+  - ΘÆóτÉ┤Σ╝┤σÑÅ∩╝ÜΦâíΣ╗▓ΘÆª
 - Piano accompaniment: Hu Zhongqin
 
-- 26:48   胡琴四重奏《Flash：流：稍纵即逝的永恒》
+- 26:48   ΦâíτÉ┤σ¢¢ΘçìσÑÅπÇèFlash∩╝Üµ╡ü∩╝Üτ¿ìτ║╡σì│ΘÇ¥τÜäµ░╕µüÆπÇï
 - 26:48 Huqin quartet: "Flash: Flow: An Eternal Moment" (arranged for huqin quartet especially for the Singapore Erhu Society; composed by Luo Siwei; performed by Weng Feng Mei, Wang Jiaqin, Huang Lijin, Huang Zhiyong)
-  - 特为新加坡二胡学会改编成胡琴四重奏
+  - τë╣Σ╕║µû░σèáσ¥íΣ║îΦâíσ¡ªΣ╝Üµö╣τ╝ûµêÉΦâíτÉ┤σ¢¢ΘçìσÑÅ
 - Arranged as a huqin quartet especially for the Singapore Erhu Society
-  - 作曲：骆思卫  
+  - Σ╜£µ¢▓∩╝ÜΘ¬åµÇ¥σì½  
 - Composed by Luo Siwei
-  - 演奏：翁凤玫 王嘉沁 黄丽金 黄志勇
+  - µ╝öσÑÅ∩╝Üτ┐üσçñτÄ½ τÄïσÿëµ▓ü Θ╗äΣ╕╜Θçæ Θ╗äσ┐ùσïç
 - Performed by Weng Feng Mei, Wang Jiaqin, Huang Lijin, Huang Zhiyong
 
-- 30:19   二胡独奏《秦腔主题随想曲》
+- 30:19   Σ║îΦâíτï¼σÑÅπÇèτºªΦàöΣ╕╗ΘóÿΘÜÅµâ│µ¢▓πÇï
 - 30:19 Erhu solo: "Qinqiang Theme Capriccio" (arranged by Zhao Zhenxiao and Lu Rirong; Erhu solo: Shen Xinyu; Yangqin accompaniment: Lin Jiahan)
-  - 编曲：赵震霄、鲁日融  
+  - τ╝ûµ¢▓∩╝ÜΦ╡╡Θ£çΘ£äπÇüΘ▓üµùÑΦ₧ì  
 - Arranged by Zhao Zhenxiao, Lu Rirong
-  - 二胡独奏：沈信宇  
+  - Σ║îΦâíτï¼σÑÅ∩╝Üµ▓êΣ┐íσ«ç  
 - Erhu solo: Shen Xinyu
-  - 扬琴伴奏：林佳瀚
+  - µë¼τÉ┤Σ╝┤σÑÅ∩╝Üµ₧ùΣ╜│τÇÜ
 - Yangqin accompaniment: Lin Jiahan
 
-- 38:15  二胡独奏《渭北叙事》
+- 38:15  Σ║îΦâíτï¼σÑÅπÇèµ╕¡σîùσÅÖΣ║ïπÇï
 - 38:15 Erhu solo: "Weibei Narrative" (Composed by Zhang Huaide; Erhu solo: Cheng Chen; Piano accompaniment: Sun Miao)
-  - 作曲：张怀德  
+  - Σ╜£µ¢▓∩╝Üσ╝áµÇÇσ╛╖  
 - Composed by Zhang Huaide
-  - 二胡独奏：程琛  
+  - Σ║îΦâíτï¼σÑÅ∩╝Üτ¿ïτÉ¢  
 - Erhu solo: Cheng Chen
-  - 钢琴伴奏：孙淼
+  - ΘÆóτÉ┤Σ╝┤σÑÅ∩╝Üσ¡Öµ╖╝
 - Piano accompaniment: Sun Miao
 
-- 46:04  小合奏《陕西民歌联奏》  
+- 46:04  σ░ÅσÉêσÑÅπÇèΘÖòΦÑ┐µ░æµ¡îΦüöσÑÅπÇï  
 - 46:04 Small ensemble: "Shaanxi Folk Song Medley" (arranged by Wang Fang Liang; performed by Wang Fang Liang, Luo Ming, Wei Yanming, Han Lei, Duan Fei, Yin Qun)
-  - 编曲：王方亮
+  - τ╝ûµ¢▓∩╝ÜτÄïµû╣Σ║«
 - Arranged by Wang Fang Liang
-  - 演奏：王方亮、罗明、魏砚铭、韩雷、段斐、尹群
+  - µ╝öσÑÅ∩╝ÜτÄïµû╣Σ║«πÇüτ╜ùµÿÄπÇüΘ¡ÅτáÜΘô¡πÇüΘƒ⌐Θ¢╖πÇüµ«╡µûÉπÇüσ░╣τ╛ñ
 - Performed by Wang Fang Liang, Luo Ming, Wei Yanming, Han Lei, Duan Fei, Yin Qun
+</div>
