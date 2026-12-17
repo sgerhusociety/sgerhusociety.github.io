@@ -7,7 +7,7 @@ excerpt_en: "Wang Xiao, a young teacher at the China Conservatory of Music and w
 date: 2025-11-19
 bilingual: true
 ---
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 {% include center-caption-image.html src="/files/2025-12-30th-anniversary/wang-xiao.jpg" %}
 备受瞩目的中国青年二胡演奏家王啸，用琴弓在传统与现代之间开辟新天地。她既在舞台上传承演绎秦派韵味，也大胆尝试现代声响实验，与此同时致力推动二胡教育创新，让年轻一代通过熟悉的旋律亲近这件古老乐器。下个月她将首次登上狮城舞台，在二胡学会30周年音乐会上献艺。
 
@@ -58,7 +58,7 @@ bilingual: true
 
 <!--more-->
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 {% include center-caption-image.html src="/files/2025-12-30th-anniversary/wang-xiao.jpg" %}
 
 <!--more-->

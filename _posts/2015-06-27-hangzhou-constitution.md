@@ -7,7 +7,7 @@ excerpt_en: "To promote the flourishing development of national music culture, b
 date: 2015-06-27
 bilingual: true
 ---
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 ## 一、比赛宗旨
 
 为推动民族音乐文化的繁荣发展，拓宽器乐演奏艺术的全球视野，促进海内外二胡艺术的广泛交流，展示民族器乐的教学水平。2015'中国浙江首届国际二胡独奏邀请赛定于8月在杭州举行。
@@ -162,7 +162,7 @@ bilingual: true
 ### 二零一五年一月
 
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 ## I. Competition Purpose
 
 To promote the flourishing development of national music culture, broaden the global vision of instrumental performance art, facilitate extensive exchange of erhu art at home and abroad, and showcase the teaching level of national instrumental music. The 2015 China Zhejiang First International Erhu Solo Invitational Competition is scheduled to be held in Hangzhou in August.

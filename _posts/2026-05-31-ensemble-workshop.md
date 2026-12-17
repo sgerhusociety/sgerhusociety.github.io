@@ -7,7 +7,7 @@ excerpt_en: "On 31 May 2026, the Singapore Erhu Society held an erhu ensemble le
 date: 2026-05-31
 bilingual: true
 ---
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 2026年5月31日，新加坡二胡学会举办了一场以“一起拉，一起玩”为主题的二胡重奏讲座。本次讲座由程琛老师主讲，主要介绍二胡重奏的基本概念，以及在合奏中如何互相聆听和配合。
 
 这次讲座特别适合初学者参加。程老师以易懂的方式讲解。独奏比较注重个人技巧和情感表达，而重奏则更强调声部之间的配合、节奏的统一和整体的默契。
@@ -19,7 +19,7 @@ bilingual: true
 感谢程琛老师的分享，也感谢所有会员的参与和支持。希望未来学会能继续举办更多类似的学习活动，让大家在音乐中共同进步，一起传承与推广二胡艺术。
 
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 On 31 May 2026, the Singapore Erhu Society held an erhu ensemble lecture themed "Play Together, Have Fun". Teacher Cheng Chen spoke on the basic concepts of erhu ensemble playing and how to listen to and coordinate with one another in an ensemble.
 
 The lecture was especially suitable for beginners. Teacher Cheng explained in an accessible way: solo playing focuses on individual technique and emotional expression, while ensemble playing emphasises coordination between parts, rhythmic unity and overall rapport.

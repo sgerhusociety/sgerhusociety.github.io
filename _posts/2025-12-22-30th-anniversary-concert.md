@@ -7,7 +7,7 @@ excerpt_en: "On the evening of 21 December, the \"Three Decades of Erhu Resonanc
 date: 2025-12-22
 bilingual: true
 ---
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 {% include center-caption-image.html src="/files/2025-12-30th-anniversary/4.jpg" %}
 12月21日晚，《琴韵三十载·薪火传新声》新加坡二胡学会成立三十周年音乐会在新加坡艺术学院SOTA音乐厅圆满举行。
 
@@ -25,7 +25,7 @@ bilingual: true
 
 <!--more-->
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 {% include center-caption-image.html src="/files/2025-12-30th-anniversary/4.jpg" %}
 On the evening of 21 December, the "Three Decades of Erhu Resonance: A New Voice Lights the Flame" concert marking the Singapore Erhu Society's 30th anniversary was held successfully at the SOTA Concert Hall.
 <!--more-->

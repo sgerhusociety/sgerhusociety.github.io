@@ -10,7 +10,7 @@ excerpt_separator: <!--more-->
 ---
 {% include center-caption-image.html src="/files/QinYuanConcert.png" maxWidth="70%" %}
 
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 Festive Arts Theatre 二胡音乐会，精彩上演！
 <!--more-->
 
@@ -20,7 +20,7 @@ Festive Arts Theatre 二胡音乐会，精彩上演！
 
 门票可在L1层顾客服务柜台兑换，每日上午10时至晚上9时开放登记，先到先得。每位成人限领两张免费门票。
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 Catch an Er Hu concert live at Festive Arts Theatre!
 <!--more-->
 

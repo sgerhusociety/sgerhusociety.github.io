@@ -10,7 +10,7 @@ bilingual: true
 
 {% include youtubePlayer.html id="Vr-yrJ0tIYk" %}
 
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 新加坡二胡学会将在本月19日晚上8点，在新加坡发展银行礼堂举行黄安源父子胡琴音乐会。
 <!--more-->
 
@@ -30,7 +30,7 @@ bilingual: true
 
 来源：《联合早报》 1998年7月18日 （早报副刊 艺苑）
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 The Singapore Erhu Society will hold the Huang Anyuan & Son Huqin Concert on 19 July at 8 pm at the DBS Auditorium.
 <!--more-->
 

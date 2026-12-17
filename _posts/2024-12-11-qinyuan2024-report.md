@@ -9,7 +9,7 @@ bilingual: true
 ---
 {% include center-caption-image.html src="/files/2024-qinyuan-concert/zaobao-report.jpg" %}
 
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 伴随着精湛的演绎，观众们时而驰骋在蒙古草原，时而泛舟于江南的小桥流水间，时而感受北方丰收的喜悦……一曲听毕，仿佛踏遍中国大江南北，直呼过瘾。
 
 相信不少华乐爱好者都对一年前的音乐会"琴缘2023"印象深刻。经过将近一年的等待，观众们盼来了"琴缘2024"。2024年11月23日晚，新加坡二胡学会再一次出现在淡滨尼天地佳节艺术剧场，带着全新的节目与大家见面。和去年相同，"琴缘2024"也是一场公益音乐会，民众可凭身份证免费领取入场门票，所有门票一天内便索取一空。
@@ -31,7 +31,7 @@ bilingual: true
 
 #### 联合早报2024年12月11日
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 With exquisite performances, the audience galloped across the Mongolian grasslands, drifted among the small bridges and flowing waters of Jiangnan, and felt the joy of the northern harvest... After listening, it felt as though they had travelled across China, north and south.
 
 [With exquisite performances, the audience galloped across the Mongolian grasslands, drifted among the small bridges and flowing waters of Jiangnan, and felt the joy of the northern harvest... After listening, it felt as though they had travelled across China, north and south.

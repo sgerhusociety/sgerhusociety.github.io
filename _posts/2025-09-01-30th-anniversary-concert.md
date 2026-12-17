@@ -7,7 +7,7 @@ excerpt_en: "On 17 November 1995, Lianhe Zaobao recorded the Erhu Society's very
 date: 2025-09-01
 bilingual: true
 ---
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 {% include center-caption-image.html src="/files/2025-12-30th-anniversary/30th_Anniversary_Concert.webp" %}
 1995年11月17日，《联合早报》以 "二胡学会首场音乐会" 为题，记录下二胡学会在新加坡维多利亚音乐厅的首次亮相。
 
@@ -45,7 +45,7 @@ bilingual: true
 
 <!--more-->
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 {% include center-caption-image.html src="/files/2025-12-30th-anniversary/30th_Anniversary_Concert.webp" %}
 On 17 November 1995, Lianhe Zaobao recorded the Erhu Society's very first appearance at Singapore's Victoria Concert Hall under the headline "Erhu Society Stages Debut Concert".
 

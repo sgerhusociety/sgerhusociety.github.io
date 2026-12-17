@@ -9,7 +9,7 @@ bilingual: true
 ---
 {% include facebookPlayer.html id="270711257451948" %}
 
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 冬天已至，春天也不远了，这场冠病疫情的寒冬正在世界各地回暖。
 
 为了提振人心，并且纪念今年新中建交30周年，由新加坡华乐总会主办、新加坡报业控股华文媒体集团协办，举行"华乐无国界•携手光明行"线上演奏活动。邀请30位中国和新加坡的著名胡琴演奏家、老师、乐团首席及二胡爱好者，在网上齐奏刘天华代表作《光明行》。
@@ -35,7 +35,7 @@ bilingual: true
 
 来源：[早报](https://www.zaobao.com.sg/zvideos/news/story20200505-1050688?utm_source=ZB_iPhone&utm_medium=share)
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 Winter has come, but spring is not far behind — the winter of the pandemic is warming around the world.
 
 To lift hearts and mark the 30th anniversary of Singapore-China diplomatic relations this year, the Singapore Chinese Orchestra and Music Federation, co-organised with Singapore Press Holdings Chinese Media Group, held the online performance "Chinese Music Without Borders — Walking Together in the Bright March", inviting 30 famous huqin players, teachers, orchestra leaders and erhu enthusiasts from China and Singapore to perform Liu Tianhua's masterpiece "March of Progress" together online.

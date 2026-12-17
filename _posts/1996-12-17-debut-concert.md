@@ -9,7 +9,7 @@ bilingual: true
 ---
 {% include center-caption-image.html src="/files/debut-concert.png" maxWidth="70%" %}
 
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 
 **Wong Chee Meng**
 
@@ -62,7 +62,7 @@ bilingual: true
 
 来源：《海峡时报》1996年12月17日，社区版。
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 
 **Wong Chee Meng**
 

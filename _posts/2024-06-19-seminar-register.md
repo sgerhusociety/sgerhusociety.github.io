@@ -7,7 +7,7 @@ excerpt_en: "On Sunday evening, 23 June, we are honoured to invite Cheng Chen to
 date: 2024-06-19
 bilingual: true
 ---
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 6月23号周日晚上，我们非常荣幸地邀请到程琛来主讲：“二胡现代曲目中的风格性”。她将与我们分享她对于二胡现代曲目风格的独到见解和深入研究。这将是一次难得的学习机会，不仅能够拓展我们对二胡音乐的认知，还能够深入探讨现代曲目的风格特点和演奏技巧。我们诚挚邀请您踊跃参与，积极互动，提出问题，与程琛一起探讨。让我们共同探索二胡音乐的魅力，共同感受其中的艺术之美。
 
 [讲座“二胡现代曲目中的风格性” (中文讲解)](https://docs.google.com/forms/d/e/1FAIpQLSfv6E1jz74VsRvQo5BP3DZOE7iZ-TxYbcHNGYsU72b0qKDWpA/viewform)
@@ -53,7 +53,7 @@ Buses available: 5,18,21, 28,46,59,  65,67, 69, 168 opposite clear water condo/o
 
 程琛目前在莱佛士音乐学院修读二胡表演硕士文凭。
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 On Sunday evening, 23 June, we are honoured to invite Cheng Chen to speak on "Character and Stylistic Features in Modern Erhu Repertoire". She will share her unique insights and in-depth research on the style of modern erhu pieces. This is a rare learning opportunity — not only to broaden our understanding of erhu music, but to explore in depth the stylistic features and performance techniques of modern repertoire. We sincerely invite you to join, engage, ask questions, and explore together with Cheng Chen. Let us discover the charm of erhu music and the beauty of its artistry together.
 
 [Seminar: Character and Stylistic Features in Modern Erhu Repertoire (Chinese-language)](https://docs.google.com/forms/d/e/1FAIpQLSfv6E1jz74VsRvQo5BP3DZOE7iZ-TxYbcHNGYsU72b0qKDWpA/viewform)

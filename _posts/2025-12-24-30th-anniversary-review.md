@@ -7,7 +7,7 @@ excerpt_en: "I was delighted to attend the Singapore Erhu Society's 30th anniver
 date: 2025-12-24
 bilingual: true
 ---
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 
 {% include center-caption-image.html src="/files/2025-12-30th-anniversary/5.webp" %}
 非常欣慰在年终之际能出席新加坡二胡学会成立30周年音乐会"琴韵三十载·薪火传新声"。晚会节目富有张力，曲目贯穿古今，从经典名曲到现代创作，再到扎根本土的作品，别具韵味。演奏形式从独奏、重奏、再到大齐奏，充分彰显胡琴音乐的无限魅力。
@@ -59,7 +59,7 @@ bilingual: true
 
 <!--more-->
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 
 {% include center-caption-image.html src="/files/2025-12-30th-anniversary/5.webp" %}
 I was delighted to attend the Singapore Erhu Society's 30th anniversary concert "Three Decades of Erhu Resonance: A New Voice Lights the Flame" at year's end. The programme was full of tension, spanning past and present — from classic masterpieces to modern compositions and locally rooted works, each with its own flavour. The performance formats, from solo and ensemble to grand unison, fully displayed the boundless charm of huqin music.

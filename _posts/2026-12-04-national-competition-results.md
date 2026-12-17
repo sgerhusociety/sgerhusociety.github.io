@@ -7,7 +7,7 @@ excerpt_en: "Congratulations to our young members for standing out in the Nation
 date: 2026-12-04
 bilingual: true
 ---
-<div data-lang="zh" lang="zh">
+<div data-lang="zh" lang="zh" markdown="1">
 热烈祝贺本会小会员在全国华乐比赛中脱颖而出，勇夺佳绩！
 
 吴尚源 —— 荣获初级组 亚军
@@ -29,7 +29,7 @@ bilingual: true
 {% include center-caption-image.html src="/files/2026-12-04-national-competition-results/2.jpg" maxWidth="70%" %}
 {% include center-caption-image.html src="/files/2026-12-04-national-competition-results/3.jpg" maxWidth="70%" %}
 </div>
-<div data-lang="en" lang="en" hidden>
+<div data-lang="en" lang="en" hidden markdown="1">
 Congratulations to our young members for standing out in the National Chinese Music Competition and winning fine results!
 
 Wu Shangyuan — Second Prize, Junior Division
