@@ -8,8 +8,10 @@ date: 2024-01-10
 bilingual: true
 ---
 {% include center-caption-image.html src="/files/QinYuanConcert-report.png" maxWidth="100%" %}
-<!--more-->
-
+<div data-lang="zh" lang="zh">
 来源：《联合早报》
+</div>
+<div data-lang="en" lang="en" hidden>
 Source: Lianhe Zaobao
-Source: Lianhe Zaobao
+</div>
+<!--more-->

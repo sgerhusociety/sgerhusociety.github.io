@@ -10,7 +10,11 @@ bilingual: true
 
 {% include youtubePlayer.html id="pJMgJcJrRD0" %}
 
+<div data-lang="zh" lang="zh">
 二胡学会全体同仁祝大家新年快乐，身体健康，阖家幸福。
-The entire Singapore Erhu Society wishes everyone a Happy New Year, good health, and happiness for the whole family.
+<!--more-->
+</div>
+<div data-lang="en" lang="en" hidden>
 The entire Singapore Erhu Society wishes everyone a Happy New Year, good health, and happiness for the whole family.
 <!--more-->
+</div>
