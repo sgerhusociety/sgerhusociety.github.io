@@ -12,6 +12,8 @@ bilingual: true
 
 音乐会反应热烈，并在欢乐的气氛中圆满落幕。演出不仅展现了乐友们对二胡与华乐的热忱，也为中华文化在社区中的传承与推广尽一份力量。
 
+<iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fweb.facebook.com%2Freel%2F2551140878659474%2F&show_text=false&width=267&t=0" width="267" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+
 </div>
 <div data-lang="en" lang="en" hidden markdown="1">
 On 2 August 2026, the Tampines United Temple Chinese Orchestra and the Singapore Erhu Society jointly presented the "Encountering the Erhu" concert at the Tampines North RC Centre.

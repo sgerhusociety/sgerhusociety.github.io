@@ -18,6 +18,8 @@ bilingual: true
 
 感谢程琛老师的分享，也感谢所有会员的参与和支持。希望未来学会能继续举办更多类似的学习活动，让大家在音乐中共同进步，一起传承与推广二胡艺术。
 
+<iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fweb.facebook.com%2Freel%2F1635002401131907%2F&show_text=false&width=357&t=0" width="357" height="476" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+
 </div>
 <div data-lang="en" lang="en" hidden markdown="1">
 On 31 May 2026, the Singapore Erhu Society held an erhu ensemble lecture themed "Play Together, Have Fun". Teacher Cheng Chen spoke on the basic concepts of erhu ensemble playing and how to listen to and coordinate with one another in an ensemble.
