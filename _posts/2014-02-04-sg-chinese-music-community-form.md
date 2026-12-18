@@ -65,7 +65,8 @@ bilingual: true
 <p data-lang="zh" lang="zh">郭勇德也认为，现在新加坡华乐发展已经到了成熟阶段，总会的成立很及时，希望能够发挥更长远的影响。总会也能够代表本地，与区域性的团体交流，面向世界。</p>
 <p data-lang="en" lang="en" hidden>Guo Yongde also believes that Singapore's Chinese music development has now reached a mature stage, and the Federation's establishment comes at just the right time; he hopes it will have a longer-lasting influence. The Federation can also represent Singapore locally, exchange with regional groups and face the world.</p>
 
-其实“华乐”是东南亚的称呼，香港称“中乐”，台湾称“国乐”，中国大陆则称“民乐”，多少隐含地域及国家政治因素，近年来“华乐”的称谓日渐被国际采纳，他们认为，新加坡的地理位置及其政治上的中立因素，相对于中港台具备更多优势，足以成为区域性的中枢。
+<p data-lang="zh" lang="zh">其实“华乐”是东南亚的称呼，香港称“中乐”，台湾称“国乐”，中国大陆则称“民乐”，多少隐含地域及国家政治因素，近年来“华乐”的称谓日渐被国际采纳，他们认为，新加坡的地理位置及其政治上的中立因素，相对于中港台具备更多优势，足以成为区域性的中枢。</p>
+<p data-lang="en" lang="en" hidden>In fact, "Chinese music" is the term used in Southeast Asia; Hong Kong calls it "Zhongyue", Taiwan calls it "Guoyue", and mainland China calls it "Minyue", each carrying certain regional and national political implications. In recent years, the term "Chinese music" has been increasingly adopted internationally. They believe that Singapore's geographical location and political neutrality give it more advantages compared to Hong Kong, Taiwan and mainland China, making it well-suited to become a regional hub.</p>
 
 <p data-lang="zh" lang="zh">总会预计来临三月举行成立典礼，郑朝吉表示，总会计划主办音乐节，收集本地作曲家的华乐创作，为本地作品提供平台，这也是总会希望达成的“新加坡特色”的目标。</p>
 <p data-lang="en" lang="en" hidden>The Federation plans to hold its inauguration ceremony this coming March. Zheng Chaoji said the Federation plans to organise music festivals, collect Chinese music compositions by local composers and provide a platform for local works — this is also the "Singapore characteristics" goal the Federation hopes to achieve.</p>
