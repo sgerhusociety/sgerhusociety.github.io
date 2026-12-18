@@ -185,12 +185,6 @@ footer {
     padding-bottom: 10px;
 }
 
-.footer-tagline {
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 1.05em;
-    margin: 10px 0;
-}
-
 .footer-description {
     color: #ffd700;
     font-style: italic;
@@ -285,24 +279,10 @@ footer {
     margin: 20px 0 10px;
 }
 
-.error-subtitle {
-    font-size: 1.5em;
-    color: #666;
-    font-style: italic;
-    margin-bottom: 30px;
-}
-
 .error-message {
     font-size: 1.15em;
     color: #444;
     margin: 15px 0 8px;
-}
-
-.error-message-en {
-    font-size: 1em;
-    color: #666;
-    font-style: italic;
-    margin-bottom: 40px;
 }
 
 .error-actions {
@@ -387,23 +367,10 @@ footer {
     margin-bottom: 10px;
 }
 
-.archive-subtitle {
-    font-size: 1.3em;
-    color: #666;
-    font-style: italic;
-    margin-bottom: 15px;
-}
-
 .archive-description {
     font-size: 1.1em;
     color: #444;
     margin: 5px 0;
-}
-
-.archive-description-en {
-    font-size: 1em;
-    color: #666;
-    font-style: italic;
 }
 
 .archive-content {
@@ -501,13 +468,6 @@ footer {
     font-weight: 500;
 }
 
-.archive-stats-en {
-    font-size: 0.95em !important;
-    color: #666 !important;
-    font-style: italic;
-    font-weight: 400 !important;
-}
-
 @media (max-width: 768px) {
     .archive-header h1 {
         font-size: 2em;
@@ -578,11 +538,6 @@ div#headimage {
 div#headimage img {
     display: block;
     width: 100%;
-    height: auto;
-}
-
-img {
-    max-width: 100%;
     height: auto;
 }
 
@@ -760,26 +715,11 @@ figcaption {
     border: none;
 }
 
-.hero-subtitle {
-    font-size: 1.3em;
-    color: rgba(255, 255, 255, 0.9);
-    margin-bottom: 20px;
-    font-weight: 400;
-}
-
 .tagline {
     font-size: 1.3em;
     font-weight: 500;
     margin-bottom: 8px;
     color: #ffd700;
-    font-style: italic;
-}
-
-.tagline-en {
-    font-size: 1.1em;
-    font-weight: 400;
-    margin-bottom: 20px;
-    color: #ffe680;
     font-style: italic;
 }
 
@@ -789,15 +729,6 @@ figcaption {
     margin: 0 auto 10px;
     line-height: 1.8;
     color: rgba(255, 255, 255, 0.95);
-}
-
-.hero-description-en {
-    font-size: 1em;
-    max-width: 800px;
-    margin: 0 auto;
-    line-height: 1.7;
-    color: rgba(255, 255, 255, 0.85);
-    font-style: italic;
 }
 
 /* Featured Event Section */
@@ -984,24 +915,12 @@ figcaption {
         font-size: 1.6em;
     }
     
-    .hero-subtitle {
-        font-size: 1.1em;
-    }
-    
     .tagline {
         font-size: 1.1em;
     }
     
-    .tagline-en {
-        font-size: 1em;
-    }
-    
     .hero-description {
         font-size: 1em;
-    }
-    
-    .hero-description-en {
-        font-size: 0.95em;
     }
     
     .featured-event {
@@ -1053,12 +972,6 @@ figcaption {
     font-size: 2.5em;
     margin-bottom: 10px;
     border: none;
-}
-
-.page-subtitle {
-    font-size: 1.4em;
-    color: rgba(255, 255, 255, 0.9);
-    margin-bottom: 15px;
 }
 
 .page-description {
@@ -1162,12 +1075,6 @@ figcaption {
 .blog-archive-link a:hover {
     color: #a0522d;
     text-decoration: underline;
-}
-
-.archive-link-en {
-    font-size: 0.95em !important;
-    color: #666 !important;
-    font-style: italic;
 }
 
 /* About Page Styles */
@@ -1327,14 +1234,6 @@ figcaption {
     margin-bottom: 10px;
 }
 
-.membership-description-en {
-    font-size: 1em;
-    line-height: 1.6;
-    color: #666;
-    font-style: italic;
-    margin-bottom: 25px;
-}
-
 .membership-cta {
     text-align: center;
     margin-top: 30px;
@@ -1359,20 +1258,6 @@ figcaption {
     background: #a0522d;
     transform: translateY(-3px);
     box-shadow: 0 6px 20px rgba(139, 69, 19, 0.4);
-}
-
-.btn-subtitle {
-    font-size: 0.75em;
-    font-weight: 400;
-    opacity: 0.9;
-}
-
-.about-society-en {
-    font-size: 1em;
-    line-height: 1.6;
-    color: #666;
-    font-style: italic;
-    margin-top: 15px;
 }
 
 .post {
