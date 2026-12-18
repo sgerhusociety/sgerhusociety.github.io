@@ -1,13 +1,16 @@
 ---
 layout: default
 title: 关于我们 About Us
+title_en: About Us
+bilingual: true
 ---
 
+
 <div class="page-header">
-    <h1>关于我们</h1>
-    <p class="page-subtitle">About Us</p>
-    <p class="page-description">了解新加坡二胡学会的历史、宗旨与团队</p>
-    <p class="page-description-en">Learn about Singapore Erhu Society's history, mission, and team</p>
+    <h1 data-lang="zh">关于我们</h1>
+    <h1 data-lang="en" hidden>About Us</h1>
+    <p class="page-description" data-lang="zh">了解新加坡二胡学会的历史、宗旨与团队</p>
+    <p class="page-description-en" data-lang="en" hidden>Learn about Singapore Erhu Society's history, mission, and team</p>
 </div>
 
 <div class="about-grid">
@@ -30,20 +33,26 @@ title: 关于我们 About Us
                     📌
                 {% endif %}
             </div>
-            <h3>{{ about.title }}</h3>
+            <h3><span data-lang="zh">{{ about.title }}</span><span data-lang="en" hidden>{{ about.title_en | default: about.title }}</span></h3>
             <div class="about-card-description">
                 {% if about.title contains '简介' and about.title contains '学会' %}
-                    了解二胡学会的成立历史与发展
+                    <span data-lang="zh">了解二胡学会的成立历史与发展</span>
+                    <span data-lang="en" hidden>Learn about the Erhu Society's founding history and development</span>
                 {% elsif about.title contains '宗旨' %}
-                    我们的使命、目标与核心价值
+                    <span data-lang="zh">我们的使命、目标与核心价值</span>
+                    <span data-lang="en" hidden>Our mission, goals and core values</span>
                 {% elsif about.title contains '执委' %}
-                    学会领导团队与执行委员会
+                    <span data-lang="zh">学会领导团队与执行委员会</span>
+                    <span data-lang="en" hidden>The Society's leadership team and Executive Committee</span>
                 {% elsif about.title contains '会长的话' or about.title contains '会长致辞' %}
-                    会长对学会发展的寄语
+                    <span data-lang="zh">会长对学会发展的寄语</span>
+                    <span data-lang="en" hidden>A message from the President on the Society's development</span>
                 {% elsif about.title contains '会长' %}
-                    认识我们的会长
+                    <span data-lang="zh">认识我们的会长</span>
+                    <span data-lang="en" hidden>Meet our President</span>
                 {% elsif about.title contains '顾问' %}
-                    学会顾问与资深导师
+                    <span data-lang="zh">学会顾问与资深导师</span>
+                    <span data-lang="en" hidden>Society advisors and senior mentors</span>
                 {% endif %}
             </div>
             <span class="about-card-arrow">→</span>

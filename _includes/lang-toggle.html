@@ -1,0 +1,61 @@
+<div class="lang-toggle-wrap" data-title-zh="{{ page.title }}" data-title-en="{{ page.title_en }}">
+    <button type="button" id="langToggle" class="lang-toggle" aria-pressed="false">English</button>
+</div>
+<script>
+    (function () {
+        var KEY = 'sgh-lang';
+        function savedLang() {
+            try { return localStorage.getItem(KEY) === 'en' ? 'en' : 'zh'; } catch (e) { return 'zh'; }
+        }
+        function apply(lang) {
+            // Scope to 'body [data-lang]': the selector always matches inside <body>
+            // only, and every data-lang element lives inside <body>, so <html> (which
+            // the no-flash head script tags with data-lang) can never match and can
+            // never be hidden — that was the page-blanking bug.
+            document.querySelectorAll('body [data-lang]').forEach(function (el) {
+                el.hidden = el.getAttribute('data-lang') !== lang;
+            });
+            var btn = document.getElementById('langToggle');
+            if (btn) {
+                var en = lang === 'en';
+                btn.setAttribute('aria-pressed', en ? 'true' : 'false');
+                btn.textContent = en ? '中文' : 'English';
+            }
+            document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+            document.documentElement.setAttribute('data-lang', lang);
+            // Title from front matter (data-title-zh / data-title-en), not by regexing
+            // document.title. If the page has no title_en, leave the title unchanged.
+            var wrap = document.querySelector('.lang-toggle-wrap');
+            var zhTitle = wrap && wrap.getAttribute('data-title-zh');
+            var enTitle = wrap && wrap.getAttribute('data-title-en');
+            if (enTitle) {
+                var siteName = 'Singapore Erhu Society Official Website';
+                document.title = (lang === 'en' ? enTitle : zhTitle) + ' | ' + siteName;
+            }
+            // Nav links: swap visible text and aria-label to the selected language.
+            document.querySelectorAll('nav a[data-label-zh]').forEach(function (a) {
+                var label = lang === 'en' ? a.getAttribute('data-label-en') : a.getAttribute('data-label-zh');
+                if (!label) return;
+                a.setAttribute('aria-label', label);
+                var span = a.querySelector('span[data-lang-zh]');
+                if (span) span.textContent = label;
+            });
+            try { localStorage.setItem(KEY, lang); } catch (e) {}
+        }
+        // Apply saved preference once the DOM is parsed. The include sits mid-body
+        // (before page content), so an immediate querySelectorAll would miss later
+        // blocks — that was the root cause of the saved preference not applying on load.
+        function init() {
+            apply(savedLang());
+            var btn = document.getElementById('langToggle');
+            if (btn) btn.addEventListener('click', function () {
+                apply(btn.getAttribute('aria-pressed') === 'true' ? 'zh' : 'en');
+            });
+        }
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+    })();
+</script>

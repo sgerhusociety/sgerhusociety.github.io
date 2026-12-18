@@ -1,13 +1,17 @@
 ---
 layout: post
 title: "小型观摩会"
+title_en: "Small Sharing Session"
+excerpt: "二胡学会于3月10日举办了一场小规模的观摩会，旨在为会员提供展示自我、学习交流的机会，促进技艺提升。尽管规模较小，但活动内容丰富，生动展现了会员们多样化的才华和水平。"
+excerpt_en: "On 10 March, the Society held a small-scale sharing session, giving members a chance to showcase themselves, learn from one another, and improve their skills."
 date: 2024-03-23
+bilingual: true
 excerpt_separator: <!--more-->
 ---
 {% include center-caption-image.html src="/files/2024-small-seminar/1.jpg" maxWidth="70%" %}
 
+<div data-lang="zh" lang="zh" markdown="1">
 二胡学会于3月10日举办了一场小规模的观摩会，旨在为会员提供展示自我、学习交流的机会，促进技艺提升。尽管规模较小，但活动内容丰富，生动展现了会员们多样化的才华和水平。
-<!--more-->
 
 观摩会呈现了来自不同级别会员的各种表演项目，包括初、中、高级水平的演奏，以及多种形式的表演，如独奏、齐奏，甚至二胡与小提琴的二重奏。这样的多样性丰富了活动内容，为会员们提供了广泛的学习体验。观摩会不仅是展示自我表演的平台，也是学习和交流的场所。我们期待着未来的活动，希望会员们积极参与讨论与交流，分享彼此的经验和技巧.
 
@@ -18,5 +22,20 @@ excerpt_separator: <!--more-->
 观摩会表演项目结束后， 表演者都依依不舍， 纷纷向在场的几位老师们询问意见、讨教，都希望自己可以在琴艺上更上一层楼。
 
 我们坚信，在未来的学习与交流中，我们会更加努力，不断提升自我，共同推动二胡音乐的发展。
+</div>
+<div data-lang="en" lang="en" hidden markdown="1">
+On 10 March, the Society held a small-scale sharing session, giving members a chance to showcase themselves, learn from one another, and improve their skills. Though small, the programme was rich and vividly displayed members' diverse talents and levels.
+
+The session featured performances by members of different levels — elementary, intermediate and advanced — in various formats including solo, ensemble, and even an erhu-violin duet. This diversity enriched the programme and gave members a wide learning experience. The session was not only a platform for performance but also a place for learning and exchange. We look forward to future events and hope members will actively discuss, exchange, and share their experience and techniques.
+
+We sincerely thank all members who took part — it was your enthusiasm and brilliant performances that made the event a success. To all audience members as well: your support and encouragement keep us going.
+
+We also thank President Wang Fang Liang, Executive Vice-President Weng Feng Mei, and Vice-President Liu Zhi Le for their encouragement.
+
+After the performances, reluctant to leave, the performers sought advice from the teachers present, all hoping to reach a new level in their playing.
+
+We are confident that in future learning and exchange we will work harder, keep improving ourselves, and together advance erhu music.
+</div>
+<!--more-->
 
 {% include center-caption-image.html src="/files/2024-small-seminar/2.jpg" maxWidth="70%" %}

@@ -81,11 +81,28 @@
 			<link rel="stylesheet" href="/assets/css/styles.css">
 		    {% feed_meta %}
     		{% seo %}
+		{% if page.bilingual %}
+		<script>
+			// No-flash: apply saved language before body renders (key sgh-lang, default zh).
+			(function () {
+				try {
+					var lang = localStorage.getItem('sgh-lang') === 'en' ? 'en' : 'zh';
+					var el = document.documentElement;
+					el.setAttribute('data-lang', lang);
+					el.lang = lang === 'en' ? 'en' : 'zh-CN';
+				} catch (e) {}
+			})();
+		</script>
+		{% endif %}
 		</head>
 		<body>
+			<!-- Top utility bar: language toggle (right-aligned), above the logo/header image -->
+			<div class="lang-utility-bar">
+				{% include lang-toggle.html %}
+			</div>
 			<!-- Skip Navigation Link for Accessibility -->
-			<a href="#main-content" class="skip-link">跳转到主要内容 Skip to main content</a>
-			
+			<a href="#main-content" class="skip-link"><span data-lang="zh" lang="zh">跳转到主要内容</span><span data-lang="en" lang="en" hidden>Skip to main content</span></a>
+
       		<div id="logoimage">
       			<picture>
       				<source srcset="/files/logo.webp" type="image/webp">
@@ -99,37 +116,42 @@
 			</picture>
 		</div> <!-- /#headimage -->
 			
-			{% include navigation.html %}			<main id="main-content" role="main" class="container">
+			{% include navigation.html %}
+			{% if page.bilingual %}
+			<main id="main-content" role="main" class="container container-bilingual" data-bilingual-page>
+			{% else %}
+			<main id="main-content" role="main" class="container">
+			{% endif %}
 			
 			{{ content }}
 			
 			</main><!-- /.container -->
 
 			<!-- Back to Top Button -->
-			<button id="backToTop" class="back-to-top" aria-label="返回顶部">
+			<button id="backToTop" class="back-to-top" aria-label="返回顶部 Back to top">
 				<span>↑</span>
 			</button>
 
 			<footer>
 				<div class="footer-content">
 					<div class="footer-section">
-						<h3>新加坡二胡学会</h3>
-						<p class="footer-tagline">Singapore Erhu Society</p>
-						<p class="footer-description">传承二胡艺术 · 弘扬华乐文化</p>
+						<h3><span data-lang="zh">新加坡二胡学会</span><span data-lang="en" hidden>Singapore Erhu Society</span></h3>
+
+						<p class="footer-description"><span data-lang="zh">传承二胡艺术 · 弘扬华乐文化</span><span data-lang="en" hidden>Preserving Erhu Heritage · Promoting Chinese Music Culture</span></p>
 					</div>
 					
 					<div class="footer-section">
-						<h3>快速链接 Quick Links</h3>
+						<h3><span data-lang="zh">快速链接</span><span data-lang="en" hidden>Quick Links</span></h3>
 						<ul class="footer-links">
-							<li><a href="/">🏠 主页</a></li>
-							<li><a href="/about/">ℹ️ 关于</a></li>
-							<li><a href="/blog/">📰 动态</a></li>
-							<li><a href="/contact-us">✉️ 联系</a></li>
+							<li><a href="/"><span data-lang="zh">🏠 主页</span><span data-lang="en" hidden>🏠 Home</span></a></li>
+							<li><a href="/about/"><span data-lang="zh">ℹ️ 关于</span><span data-lang="en" hidden>ℹ️ About</a></li>
+							<li><a href="/blog/"><span data-lang="zh">📰 动态</span><span data-lang="en" hidden>📰 News</a></li>
+							<li><a href="/contact-us"><span data-lang="zh">✉️ 联系</span><span data-lang="en" hidden>✉️ Contact</a></li>
 						</ul>
 					</div>
 					
 					<div class="footer-section">
-						<h3>联系我们 Contact</h3>
+						<h3><span data-lang="zh">联系我们</span><span data-lang="en" hidden>Contact</span></h3>
 						<ul class="footer-contact">
 							<li>
 								<a href="mailto:sgerhusociety@yahoo.com.sg">
@@ -146,8 +168,8 @@
 				</div>
 				
 				<div class="footer-bottom">
-					<p>&copy; 1995-2026 新加坡二胡学会 Singapore Erhu Society. All rights reserved.</p>
-					<p class="footer-credits">成立于1995年 | Established in 1995</p>
+					<p>&copy; 1995-2026 <span data-lang="zh">新加坡二胡学会</span><span data-lang="en" hidden>Singapore Erhu Society</span>. All rights reserved.</p>
+					<p class="footer-credits"><span data-lang="zh">成立于1995年</span><span data-lang="en" hidden>Established in 1995</span></p>
 			</div>
 		</footer>
 		

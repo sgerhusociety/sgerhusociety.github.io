@@ -1666,6 +1666,8 @@ hr[style*="border-width:2px"] {
     nav ul {
         gap: 3px;
         padding: 4px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
     
     nav ul li a {
@@ -1673,6 +1675,12 @@ hr[style*="border-width:2px"] {
         font-size: 13px;
         white-space: nowrap;
         font-family: 'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+    }
+
+    .lang-toggle {
+        padding: 6px 10px;
+        font-size: 13px;
+        white-space: nowrap;
     }
     
     .post-preview, .post {
@@ -1691,10 +1699,6 @@ hr[style*="border-width:2px"] {
 
 /* iPhone landscape mode */
 @media (max-width: 896px) and (orientation: landscape) {
-    nav {
-        position: relative;
-    }
-    
     nav ul {
         flex-direction: row;
         flex-wrap: wrap;
@@ -1725,6 +1729,51 @@ hr[style*="border-width:2px"] {
     .post-preview:hover {
         transform: none;
     }
+}
+
+/* Language toggle (bilingual pages) — sits in a slim top utility bar above the
+   logo/header image. The bar is static (scrolls away with the page); the nav bar
+   below it remains the sticky element, so the menu stays centred and unshifted. */
+
+.lang-utility-bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 6px 12px;
+    box-sizing: border-box;
+    background: #faf6f0; /* matches body background — a light neutral, not a coloured bar */
+}
+
+.lang-toggle-wrap {
+    display: contents;
+}
+
+.lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    background: #fff;
+    color: #8b4513;
+    border: 2px solid #8b4513;
+    border-radius: 999px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif;
+    font-size: 0.95em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.lang-toggle:hover {
+    background: #f5e6d3;
+    color: #8b4513;
+}
+
+.lang-toggle:focus {
+    outline: 3px solid #ffd700;
+    outline-offset: 2px;
 }
 
 /* Back to Top Button */

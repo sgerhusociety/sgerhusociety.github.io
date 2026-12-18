@@ -1,34 +1,37 @@
 ---
 layout: default
 title: 新加坡二胡学会
+title_en: Singapore Erhu Society
+bilingual: true
+description: 新加坡二胡学会成立于1995年，致力于推广二胡艺术，为本地二胡爱好者提供交流与学习的平台。
 ---
 
 <!-- Hero Welcome Section -->
 <div class="hero-section">
-	<h1>欢迎来到新加坡二胡学会</h1>
-	<p class="hero-subtitle">Welcome to Singapore Erhu Society</p>
-	<p class="tagline">传承二胡艺术 · 弘扬华乐文化</p>
-	<p class="tagline-en">Preserving Erhu Heritage · Promoting Chinese Music Culture</p>
-	<p class="hero-description">自1995年成立以来，我们致力于推广二胡艺术，为本地二胡爱好者提供交流与学习的平台。</p>
-	<p class="hero-description-en">Since 1995, we have been dedicated to promoting the art of Erhu and providing a platform for local Erhu enthusiasts to connect and learn.</p>
+	<h1><span data-lang="zh">欢迎来到新加坡二胡学会</span><span data-lang="en" hidden>Welcome to Singapore Erhu Society</span></h1>
+
+	<p class="tagline"><span data-lang="zh">传承二胡艺术 · 弘扬华乐文化</span><span data-lang="en" hidden>Preserving Erhu Heritage · Promoting Chinese Music Culture</span></p>
+	<p class="hero-description"><span data-lang="zh">自1995年成立以来，我们致力于推广二胡艺术，为本地二胡爱好者提供交流与学习的平台。</span><span data-lang="en" hidden>Since 1995, we have been dedicated to promoting the art of Erhu and providing a platform for local Erhu enthusiasts to connect and learn.</span></p>
 </div>
 
 
 <div class="blurb">
-	<h2 class="section-title">最新动态 Latest News</h2>
+	<h2 class="section-title"><span data-lang="zh">最新动态</span><span data-lang="en" hidden>Latest News</span></h2>
 
 	{% for post in site.posts limit:10 %}
+		{% assign post_excerpt_en = post.excerpt_en | default: post.excerpt %}
 		<article class="post-preview">
 			<div class="post-header">
-				<span class="blog-in-home post-date">{{ post.date | date: "%Y年%m月%d日" }}</span>
+				<span class="blog-in-home post-date"><span data-lang="zh">{{ post.date | date: "%Y年%m月%d日" }}</span><span data-lang="en" hidden>{{ post.date | date: "%d %b %Y" }}</span></span>
 			</div>
 			<h3 class="post-title">
-				<a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
+				<a href="{{ site.baseurl }}{{ post.url }}"><span data-lang="zh">{{ post.title }}</span><span data-lang="en" hidden>{{ post.title_en | default: post.title }}</span></a>
 			</h3>
 			<div class="post-excerpt">
-				{{ post.excerpt | strip_html | truncatewords: 50 }}
+				<span data-lang="zh">{{ post.excerpt | strip_html | truncatewords: 50 }}</span>
+				<span data-lang="en" hidden>{{ post_excerpt_en | strip_html | truncatewords: 50 }}</span>
 			</div>
-			<a class="read-more" href="{{ site.baseurl }}{{ post.url }}">阅读全文 →</a>
+			<a class="read-more" href="{{ site.baseurl }}{{ post.url }}"><span data-lang="zh">阅读全文 →</span><span data-lang="en" hidden>Read more →</span></a>
 		</article>
 		{% unless forloop.last %}
 			<hr class="post-divider">
@@ -38,7 +41,6 @@ title: 新加坡二胡学会
 
 <!-- Social Media Section -->
 <div class="social-media-section">
-	<h2 class="section-title">关注我们 Follow Us</h2>
+	<h2 class="section-title"><span data-lang="zh">关注我们</span><span data-lang="en" hidden>Follow Us</span></h2>
     {% include social-media.html %}
 </div>
-

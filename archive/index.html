@@ -1,14 +1,15 @@
 ---
 layout: default
 title: 活动归档
+title_en: Archive
+bilingual: true
+description: 按年份浏览新加坡二胡学会历年活动与新闻。
 ---
 
 <div class="archive-page">
     <div class="archive-header">
-        <h1>📚 活动归档</h1>
-        <p class="archive-subtitle">Archive</p>
-        <p class="archive-description">按年份浏览学会历年活动与新闻</p>
-        <p class="archive-description-en">Browse our events and news by year</p>
+        <h1><span data-lang="zh">📚 活动归档</span><span data-lang="en" hidden>📚 Archive</span></h1>
+        <p class="archive-description"><span data-lang="zh">按年份浏览学会历年活动与新闻</span><span data-lang="en" hidden>Browse our events and news by year</span></p>
     </div>
 
     <div class="archive-content">
@@ -18,16 +19,16 @@ title: 活动归档
         <div class="archive-year-section">
             <h2 class="archive-year">
                 <span class="year-number">{{ year.name }}</span>
-                <span class="post-count">({{ year.items | size }} 篇)</span>
+                <span class="post-count">(<span data-lang="zh">{{ year.items | size }} 篇</span><span data-lang="en" hidden>{{ year.items | size }} posts</span>)</span>
             </h2>
             
             <div class="archive-posts">
                 {% for post in year.items %}
                 <div class="archive-post-item">
-                    <span class="archive-post-date">{{ post.date | date: "%m月%d日" }}</span>
-                    <a href="{{ post.url }}" class="archive-post-title">{{ post.title }}</a>
+                    <span class="archive-post-date"><span data-lang="zh">{{ post.date | date: "%m月%d日" }}</span><span data-lang="en" hidden>{{ post.date | date: "%d %b" }}</span></span>
+                    <a href="{{ post.url }}" class="archive-post-title"><span data-lang="zh">{{ post.title }}</span><span data-lang="en" hidden>{{ post.title_en | default: post.title }}</span></a>
                     {% if post.excerpt %}
-                    <p class="archive-post-excerpt">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+                    <p class="archive-post-excerpt"><span data-lang="zh">{{ post.excerpt | strip_html | truncatewords: 30 }}</span><span data-lang="en" hidden>{{ post.excerpt_en | default: post.excerpt | strip_html | truncatewords: 30 }}</span></p>
                     {% endif %}
                 </div>
                 {% endfor %}
@@ -37,7 +38,6 @@ title: 活动归档
     </div>
     
     <div class="archive-stats">
-        <p>共 {{ site.posts | size }} 篇文章，跨越 {{ postsByYear | size }} 年</p>
-        <p class="archive-stats-en">{{ site.posts | size }} articles across {{ postsByYear | size }} years</p>
+        <p><span data-lang="zh">共 {{ site.posts | size }} 篇文章，跨越 {{ postsByYear | size }} 年</span><span data-lang="en" hidden>{{ site.posts | size }} articles across {{ postsByYear | size }} years</span></p>
     </div>
 </div>

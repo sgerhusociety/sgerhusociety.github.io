@@ -1,13 +1,16 @@
 ---
 layout: post
 title: "王啸首登狮城舞台 为古老二胡开辟现代新声"
+title_en: "Wang Xiao Debuts on the Singapore Stage: A Modern New Voice for the Ancient Erhu"
+excerpt: "备受瞩目的中国青年二胡演奏家王啸，用琴弓在传统与现代之间开辟新天地。她既在舞台上传承演绎秦派韵味，也大胆尝试现代声响实验，与此同时致力推动二胡教育创新，让年轻一代通过熟悉的旋律亲近这件古老乐器。下个月她将首次登上狮城舞台，在二胡学会30周年音乐会上献艺。"
+excerpt_en: "Wang Xiao, a young teacher at the China Conservatory of Music and winner of the 2019 China Music Golden Bell Award, is one of the most striking young erhu performers today."
 date: 2025-11-19
+bilingual: true
 ---
+<div data-lang="zh" lang="zh" markdown="1">
 {% include center-caption-image.html src="/files/2025-12-30th-anniversary/wang-xiao.jpg" %}
-
 备受瞩目的中国青年二胡演奏家王啸，用琴弓在传统与现代之间开辟新天地。她既在舞台上传承演绎秦派韵味，也大胆尝试现代声响实验，与此同时致力推动二胡教育创新，让年轻一代通过熟悉的旋律亲近这件古老乐器。下个月她将首次登上狮城舞台，在二胡学会30周年音乐会上献艺。
 
-<!--more-->
 
 ## 代表当今二胡演奏技术的最高水准
 
@@ -37,7 +40,6 @@ date: 2025-11-19
 
 如今，她把更多期待放在新作品的诞生上。相比名气，她更看重能否为二胡留下真正"立得住"的新作，既能延续二胡本身的文化血脉，又能进入未来的舞台与课本。作为首演者，她推动着更多委约创作；作为正在成长的创作者，她也慢慢探索自己的写作方向。
 
----
 
 ### 《琴韵三十载·薪火传新声》
 
@@ -51,6 +53,59 @@ date: 2025-11-19
 
 **购票**：[sistic.com.sg/events/erhu1225](https://sistic.com.sg/events/erhu1225)
 
----
 
 *本文转载自《联合早报》2025年11月19日文化版面，作者：张鹤杨*
+
+<!--more-->
+</div>
+<div data-lang="en" lang="en" hidden markdown="1">
+{% include center-caption-image.html src="/files/2025-12-30th-anniversary/wang-xiao.jpg" %}
+
+<!--more-->
+
+## Representing the Highest Standard of Erhu Performance Today
+
+Wang Xiao, a young teacher at the China Conservatory of Music and winner of the 2019 China Music Golden Bell Award, is one of the most striking young erhu performers today. Wang Fangliang, president of the Singapore Erhu Society, describes her as "representing the highest standard of erhu performance today". On 21 December she makes her Singapore debut, performing the Mongolian-style Fifth Erhu Rhapsody: Hymn and the classic Red Plum Capriccio.
+
+Born in 1994 in Tianshui, Gansu, she grew up in a family rich in artistic atmosphere. Her father taught the erhu at a local teachers' college and her mother was a Qinqin opera performer. Wang Xiao says she "grew up in the womb listening to my mother sing and my father play." Unlike the common narrative of being forced to practise, she feels playing the erhu is as natural as eating and sleeping — part of life.
+
+### Advocating an Aesthetic Renewal of Teaching Materials
+
+Her father was her first teacher, but never gentle in his teaching: the timing of an etude had to be precise to the second, and any excess meant starting over. Such training is uncommon in the erhu world, yet it spared her a long phase of "squeaking" and put her on the right method from the start. At 10 she entered the Affiliated Primary School of the Central Conservatory of Music, and her mother accompanied her studies in Beijing for many years.
+
+Now a teacher at a professional conservatory, Wang Xiao is able to re-examine the state of erhu education. In her master's thesis she compiled erhu grading examination numbers over the past decade across several provinces, and the data show a clear downward trend — contrasting with sustained growth in guzheng, piano and other instruments. The reasons are not complex, she says bluntly: "On one hand, the erhu is a bowed instrument that is hard to master and unlovely in early stages; on the other, many beginner materials still stick to traditional repertoire and lack appeal for modern children."
+
+In her view, bringing the erhu to the next generation means not lowering the threshold but introducing tradition in a way they understand. She insists on rigorous tone training, especially the "sound texture" of right-hand bowing, and advocates an aesthetic renewal of teaching materials — contemporary educators must win new linguistic entry points for the erhu, so children first love the instrument and may later love tradition.
+
+### Opening Up Imagination About the Erhu
+
+As a performer she seeks her own balance between "tradition" and "innovation". Qinqin opera and the Qin-school style are her mother tongue and instinct, and she performs works in her home style at almost every concert. But she knows a single style becomes a limitation. During university she proactively studied Jiangnan sizhu, Yu opera, Peking opera and other regional systems, so her musical language has roots while continually widening.
+
+The concert that satisfies her most recently was her project-completion performance for a National Arts Fund grant she applied for personally. The first half featured a traditional folk orchestra performing new opera-themed works written for her by various composers, preserving the language and forms of traditional folk music; the second half abruptly opened another sonic space: she boldly adopted the "four electric instruments" — electric bass, electric guitar, keyboards and drums — creating a modern soundscape in which folk music is reborn in a broader, more rhythmic framework.
+
+### Keeping a High-Energy Life Offstage
+
+Offstage, Wang Xiao keeps a high-energy rhythm. She jokes she is "someone who sleeps a lot but is full of energy when awake" and does not procrastinate much. She exercises weekly: running, pilates, badminton, gym — maintaining 15 km of running a week even amid busy teaching and performing. She believes these activities build not only physical strength but directly support her profession: arm strength, body resilience, endurance.
+
+Her path has not been smooth; even a naturally gifted player like Wang Xiao has faced defeats in important competitions and setbacks in her career. "On the artistic path there must be setbacks. Without setbacks, there is no musicality." She neither avoids nor embellishes these experiences. The only thing she persisted with during those periods was practising every day. "A little more persistence for no reason" is her motto.
+
+Today she places greater hopes on the birth of new works. Compared with fame, she values more whether truly durable new works can be left for the erhu — works that continue its cultural lineage and enter future stages and textbooks. As a premiere performer she drives more commissioned works; as a developing composer she slowly explores her own direction in writing.
+
+---
+
+### Three Decades of Erhu Resonance: A New Voice Lights the Flame
+
+**Date**: 21 December 2025 (Sunday)
+
+**Time**: 7:30 pm
+
+**Venue**: Concert Hall, SOTA (Singapore Academy of the Arts)
+
+**Tickets**: $20–$30 (Cultural Medallion/Gift Card eligible)
+
+**Tickets**: [sistic.com.sg/events/erhu1225](https://sistic.com.sg/events/erhu1225)
+
+---
+
+*Reprinted from Lianhe Zaobao, 19 November 2025, Culture page, by Zhang Heyang*
+</div>

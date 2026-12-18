@@ -3,6 +3,8 @@
          {% for item in site.data.navigation %}
             <li>
                 <a href="{{ item.link }}"
+                data-label-zh="{{ item.name }}"
+                data-label-en="{{ item.name_en }}"
                 aria-label="{{ item.name | remove: '🏠 ' | remove: 'ℹ️ ' | remove: '📰 ' | remove: '📚 ' | remove: '✉️ ' }}"
                 {% if item.link == "/" %}
                     {% if page.url == "/" %}
@@ -19,7 +21,7 @@
                 {% elsif page.url contains item.link %}
                     class="current" aria-current="page"    
                 {% endif %}>
-                    {{ item.name }}
+                    <span data-lang-zh>{{ item.name }}</span>
                 </a>
             </li>
         {% endfor %}
