@@ -37,7 +37,7 @@
 			  "@context": "https://schema.org",
 			  "@type": "{% if page.layout == 'post' %}Article{% else %}Organization{% endif %}",
 			  {% if page.layout == 'post' %}
-			  "headline": "{{ page.title }}",
+			  "headline": {{ page.title | jsonify }},
 			  "datePublished": "{{ page.date | date_to_xmlschema }}",
 			  "dateModified": "{{ page.date | date_to_xmlschema }}",
 			  "author": {
@@ -54,7 +54,7 @@
 			    }
 			  },
 		  "image": "{{ site.url }}/files/{% if page.image %}{{ page.image }}{% else %}og-image.webp{% endif %}",
-		  "description": "{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}"
+		  "description": {{ page.excerpt | strip_html | strip_newlines | truncate: 160 | jsonify }}
 		  {% else %}
 		  "name": "Singapore Erhu Society",
 		  "alternateName": "新加坡二胡学会",
