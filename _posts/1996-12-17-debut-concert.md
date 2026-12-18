@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Erhu Society Stages Debut Concert"
+title: "二胡学会首场演出"
 title_en: "Erhu Society Stages Debut Concert"
 excerpt: "成立仅一年的二胡学会，由喜爱中国两弦乐器的爱好者组成，今晚将在维多利亚音乐厅举行首场演出。"
 excerpt_en: "The year-old Erhu Society, formed by lovers of the two-string Chinese instrument, will stage its debut performance at the Victoria Concert Hall tonight."

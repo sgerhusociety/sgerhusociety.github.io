@@ -31,4 +31,9 @@ Mark your calendars for 30 Dec from 7.30PM!
 Tickets to catch the show at Festive Arts Theatre can be redeemed in advance at the Customer Service Counter on L1, upon registration from 10am to 9pm daily and they are based on a first-come first-served basis. 1 adult is entitled 2 complimentary tickets only.
 </div>
 
+<div data-lang="en" lang="en" hidden markdown="1">
+[Click here for more concert information](/files/2023-booklet-final3.pdf)
+</div>
+<div data-lang="zh" lang="zh" markdown="1">
 [点击获取更多音乐会讯息](/files/2023-booklet-final3.pdf)
+</div>
