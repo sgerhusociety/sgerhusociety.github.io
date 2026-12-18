@@ -14,9 +14,3 @@ bilingual: true
 
 <p data-lang="zh" lang="zh">感谢马炎庆议员出席支持，感谢各位演出人员，以及Our Tampines Hub和全体台前幕后的工作人员！</p>
 <p data-lang="en" lang="en" hidden>We thank Member of Parliament Mr Baey Yam Keng for attending and supporting the event, as well as all the performers and staff at Our Tampines Hub and everyone behind the scenes!</p>
-
-***
-
-On August 25th, the Singapore Erhu Society, Tampines Chinese Temple Chinese Orchestra, and Taichung Shixian Huqin Orchestra jointly presented the performance ‘Lion String Drums Celebrate Double Jubilee’ to celebrate Singapore’s 54th National Day and the bicentennial of Singapore’s founding.
-
-We thank Member of Parliament Mr. Baey Yam Keng for attending and supporting the event, as well as all the performers and staff at Our Tampines Hub!
