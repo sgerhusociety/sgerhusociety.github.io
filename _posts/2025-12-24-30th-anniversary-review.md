@@ -104,10 +104,11 @@ The most anticipated piece of the concert was Wang Jianmin's "Fifth Erhu Rhapsod
 
 {% include youtubePlayer.html id="sNcSA6ptdm8" %}
 
+The concert closed with a grand ensemble performance of *Boundless* (《无界》), composed by Liu Zhile — a most heartwarming tribute to SG60 and the Society's 30th anniversary. Conducted by Liu Zhile himself and led by Wang Fang Liang, the performance was full of power, bringing the concert to its climax amid cheers and applause.
+
 ---
 
-**Author: He Weishan**  
-*Executive Director, Singapore Chinese Orchestra; Vice-President, Singapore Council for Chinese Music*
-
+**Author: He Weishan**
+*Executive Director of the Singapore Chinese Orchestra; Vice-President of the Singapore Chinese Music Federation*
 *Reprinted from Lianhe Zaobao*
 </div>
