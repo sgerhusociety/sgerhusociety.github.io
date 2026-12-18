@@ -22,4 +22,9 @@ Join us on Sat, 23 November from 7.30PM for this interactive and enchanting perf
 <!--more-->
 </div>
 
-[演出节目单 | Concert Programme](/files/2024-booklet1.2.pdf)
+<div data-lang="zh" lang="zh" markdown="1">
+[演出节目单 \| Concert Programme](/files/2024-booklet1.2.pdf)
+</div>
+<div data-lang="en" lang="en" hidden markdown="1">
+[演出节目单 \| Concert Programme](/files/2024-booklet1.2.pdf)
+</div>
