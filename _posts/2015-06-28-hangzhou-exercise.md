@@ -17,45 +17,45 @@ bilingual: true
 <p data-lang="zh" lang="zh">小汇报开始之前，选手们进行抽签决定出场顺序。</p>
 <p data-lang="en" lang="en" hidden>Before the showcase began, the contestants drew lots to decide their performance order.</p>
 
-{% include center-caption-image.html src="/files/hz_exercise/1.webp" caption="抽签决定出场顺序" %}
+{% include center-caption-image.html src="/files/hz_exercise/1.webp" caption="抽签决定出场顺序" caption_en="Drawing lots to decide the performance order" %}
 
 <p data-lang="zh" lang="zh">选手们先进行了第一轮复赛曲目的演奏，每人限时六分钟。</p>
 <p data-lang="en" lang="en" hidden>The contestants first performed their semi-final pieces in the first round, each limited to six minutes.</p>
 
-{% include center-caption-image.html src="/files/hz_exercise/kai-ming.webp" caption="开铭演奏《听松》" %}
+{% include center-caption-image.html src="/files/hz_exercise/kai-ming.webp" caption="开铭演奏《听松》" caption_en="Kaiming performing Listening to the Pines" %}
 
-{% include center-caption-image.html src="/files/hz_exercise/yongfang.webp" caption="永芳演奏《病中吟》" %}
+{% include center-caption-image.html src="/files/hz_exercise/yongfang.webp" caption="永芳演奏《病中吟》" caption_en="Yongfang performing Lament in Sickness" %}
 
-{% include center-caption-image.html src="/files/hz_exercise/jiaqin.webp" caption="嘉沁演奏《翻身歌》" %}
+{% include center-caption-image.html src="/files/hz_exercise/jiaqin.webp" caption="嘉沁演奏《翻身歌》" caption_en="Jiaqin performing The Song of Turning Over" %}
 
-{% include center-caption-image.html src="/files/hz_exercise/liangchen.webp" caption="良辰演奏《阳光照耀着塔什库尔干》" %}
+{% include center-caption-image.html src="/files/hz_exercise/liangchen.webp" caption="良辰演奏《阳光照耀着塔什库尔干》" caption_en="Liangchen performing Sunshine Shining on Tashkurgan" %}
 
-{% include center-caption-image.html src="/files/hz_exercise/cc.webp" caption="程琛演奏《第一二胡狂想曲》" %}
+{% include center-caption-image.html src="/files/hz_exercise/cc.webp" caption="程琛演奏《第一二胡狂想曲》" caption_en="Cheng Chen performing Erhu Rhapsody No. 1" %}
 
 <p data-lang="zh" lang="zh">休息过后，选手们又进行了第二轮决赛指定曲目的演奏。</p>
 <p data-lang="en" lang="en" hidden>After the break, the contestants performed the prescribed final-round pieces in the second round.</p>
 
-{% include center-caption-image.html src="/files/hz_exercise/kai-ming-2.webp" caption="开铭演奏海外组指定曲目《第二二胡狂想曲》" %}
+{% include center-caption-image.html src="/files/hz_exercise/kai-ming-2.webp" caption="开铭演奏海外组指定曲目《第二二胡狂想曲》" caption_en="Kaiming performing the overseas category prescribed piece Erhu Rhapsody No. 2" %}
 
-{% include center-caption-image.html src="/files/hz_exercise/yongfang-2.webp" caption="永芳演奏海外组指定曲目《一枝花》" %}
+{% include center-caption-image.html src="/files/hz_exercise/yongfang-2.webp" caption="永芳演奏海外组指定曲目《一枝花》" caption_en="Yongfang performing the overseas category prescribed piece A Spray of Flowers" %}
 
-{% include center-caption-image.html src="/files/hz_exercise/jiaqin-2.webp" caption="嘉沁演奏海外组指定曲目《光明行》" %}
+{% include center-caption-image.html src="/files/hz_exercise/jiaqin-2.webp" caption="嘉沁演奏海外组指定曲目《光明行》" caption_en="Jiaqin performing the overseas category prescribed piece March of Brightness" %}
 
-{% include center-caption-image.html src="/files/hz_exercise/liangchen-2.webp" caption="良辰演奏海外组指定曲目《一枝花》" %}
+{% include center-caption-image.html src="/files/hz_exercise/liangchen-2.webp" caption="良辰演奏海外组指定曲目《一枝花》" caption_en="Liangchen performing the overseas category prescribed piece A Spray of Flowers" %}
 
-{% include center-caption-image.html src="/files/hz_exercise/cc-2.webp" caption="程琛演奏成年组指定曲目《山村小景》" %}
+{% include center-caption-image.html src="/files/hz_exercise/cc-2.webp" caption="程琛演奏成年组指定曲目《山村小景》" caption_en="Cheng Chen performing the adult category prescribed piece Small Scenes of a Mountain Village" %}
 
 <p data-lang="zh" lang="zh">选手们演奏完毕之后，王方亮老师对选手们的发挥进行了详细的点评，并指导了选手们如何在台上克服紧张心理以及平时应该如何更有效地练琴，使在场听众——其他二胡学会的成员也能从中获益</p>
 <p data-lang="en" lang="en" hidden>After the performances, Teacher Wang Fang Liang gave detailed comments on the contestants' playing and advised them on how to overcome stage nerves and how to practise more effectively, so that the audience — the other Erhu Society members present — also benefited.</p>
 
-{% include center-caption-image.html src="/files/hz_exercise/wanglaoshi.webp" caption="王方亮老师进行点评" %}
+{% include center-caption-image.html src="/files/hz_exercise/wanglaoshi.webp" caption="王方亮老师进行点评" caption_en="Teacher Wang Fang Liang giving comments" %}
 
-{% include center-caption-image.html src="/files/hz_exercise/wanglaoshi-2.webp" caption="王方亮老师继续点评" %}
+{% include center-caption-image.html src="/files/hz_exercise/wanglaoshi-2.webp" caption="王方亮老师继续点评" caption_en="Teacher Wang Fang Liang continuing his comments" %}
 
 <p data-lang="zh" lang="zh">在场的会员们也参与进了讨论，为选手们提出许多宝贵的意见。特别是我们的老会员，亦是选手们的大师姐韩咏梅女士，现任新加坡《联合早报》新闻总编辑室主任，也曾经是1996年新加坡华乐大赛二胡组冠军。她从演奏技术上给了选手们很专业的意见。</p>
 <p data-lang="en" lang="en" hidden>The members present also joined the discussion and offered the contestants many valuable opinions. In particular, our veteran member and the contestants' senior fellow student Ms Han Yong Mei — currently head of the news desk at Singapore's Lianhe Zaobao, and former winner of the erhu category at the 1996 Singapore Chinese Music Competition — gave the contestants very professional advice on playing technique.</p>
 
-{% include center-caption-image.html src="/files/hz_exercise/together.webp" caption="会员们参与讨论" %}
+{% include center-caption-image.html src="/files/hz_exercise/together.webp" caption="会员们参与讨论" caption_en="Members joining the discussion" %}
 
 <p data-lang="zh" lang="zh">离杭州大赛还有一个多月的时间啦！希望选手们在接下来的日子里继续努力，发挥出自己最好的水平。比赛的结果是其次的，但是在此过程中逐渐提高自己的水平，同时更加热爱二胡这门艺术。王会长在结尾说得好：大家都是业余爱好者，走到一起”玩“二胡，虽然要以专业的态度和要求来对待学习的过程，但是最重要的是对二胡的热情。</p>
 <p data-lang="en" lang="en" hidden>There is still more than a month to go before the Hangzhou competition! We hope the contestants will continue to work hard and perform at their best. Competition results are secondary; what matters is gradually raising one's level in the process while loving the art of the erhu more. President Wang put it well at the close: we are all amateur enthusiasts who came together to "play" the erhu — although we should approach learning with a professional attitude and standards, the most important thing is our passion for the erhu.</p>

@@ -14,6 +14,8 @@ bilingual: true
 
 有兴趣出席讲座的朋友，请点以上的链接填写表格。
 
+{% include center-caption-image.html src="/files/2024-cheng-cheng-seminar/cheng-cheng.jpeg" maxWidth="70%" %}
+
 ### 活动详情
 
 - 日期：6月23日 星期天
@@ -60,9 +62,10 @@ On Sunday evening, 23 June, we are honoured to invite Cheng Chen to speak on "Ch
 
 If you are interested in attending, please click the link above to fill in the form.
 
+{% include center-caption-image.html src="/files/2024-cheng-cheng-seminar/cheng-cheng.jpeg" maxWidth="70%" %}
+
 ### Event Details
 
-- Date: Sunday, June 23rd
 - Date: Sunday, 23 June
 - Time: 7:00 - 8:00 PM
 - Venue: Aquarius by the Park, Bedok Reservoir View Function Hall - Club House
@@ -82,7 +85,7 @@ Please register the event with link above.
 
 ### Event Details
 
-- Date: Sunday, June 23rd
+- Date: Sunday, 23 June
 - Time: 7:00 - 8:00 PM
 - Venue: Aquarius by the Park, Bedok Reservoir View Function Hall - Club House
 
