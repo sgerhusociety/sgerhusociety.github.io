@@ -14,15 +14,15 @@ bilingual: true
 <p data-lang="zh" lang="zh">今年的比赛将在韩国的首尔举行，于是学会于3月5日下午为准备出战韩国的会员们举行了热身小汇报。今年参加比赛的选手都是年龄在11到15岁之间的小会员。别看他们年龄小，可是都已经是学琴五年以上的老队员了~~~ 学会的副会长翁凤梅老师也莅临的小汇报，为选手们加油打气，更对他们的表现进行了评价，也提出了很多专业方面的宝贵意见，使小选手们和到场的观众都受益匪浅。</p>
 <p data-lang="en" lang="en" hidden>This year's competition will be held in Seoul, Korea, so on the afternoon of 5 March the Society held a warm-up showcase for the members preparing to compete. This year's contestants are all young members aged 11 to 15. Don't let their age fool you — they have all been studying the erhu for over five years. The Society's Vice-President, Teacher Weng Fengmei, also came to the showcase to cheer on the contestants, evaluate their performances and offer much valuable professional advice, which benefited both the young players and the audience.</p>
 
-{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-1-min.png" maxWidth="70%" %}
+{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-1-min.webp" maxWidth="70%" %}
 
-{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-2-min.png" maxWidth="70%" %}
+{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-2-min.webp" maxWidth="70%" %}
 
-{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-3-min.png" maxWidth="70%" %}
+{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-3-min.webp" maxWidth="70%" %}
 
-{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-4-min.png" maxWidth="70%" %}
+{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-4-min.webp" maxWidth="70%" %}
 
-{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-5-min.png" maxWidth="70%" %}
+{% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-5-min.webp" maxWidth="70%" %}
 
 {% include center-caption-image.html src="/files/2016-03-korea-contest-prepare/korea-6-min.jpg" maxWidth="70%" %}
 

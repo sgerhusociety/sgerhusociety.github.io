@@ -51,4 +51,4 @@ Musically, the Huang father and son, in addition to their respective solo progra
 Source: Lianhe Zaobao, 18 July 1998 (Zaobao Supplement, Arts World)
 </div>
 
-{% include center-caption-image.html src="/files/huang-an-yuan-concert.png" maxWidth="70%" %}
+{% include center-caption-image.html src="/files/huang-an-yuan-concert.webp" maxWidth="70%" %}

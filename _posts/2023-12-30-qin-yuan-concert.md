@@ -8,7 +8,7 @@ date: 2023-12-30
 bilingual: true
 excerpt_separator: <!--more-->
 ---
-{% include center-caption-image.html src="/files/QinYuanConcert.png" maxWidth="70%" %}
+{% include center-caption-image.html src="/files/QinYuanConcert.webp" maxWidth="70%" %}
 
 <div data-lang="zh" lang="zh" markdown="1">
 Festive Arts Theatre 二胡音乐会，精彩上演！

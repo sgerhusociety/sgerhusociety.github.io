@@ -7,7 +7,7 @@ excerpt_en: "Shen Cheng, the accomplished banhu virtuoso and prized student of C
 date: 2002-12-25
 bilingual: true
 ---
-{% include center-caption-image.html src="/files/shencheng.png" maxWidth="70%" %}
+{% include center-caption-image.html src="/files/shencheng.webp" maxWidth="70%" %}
 
 <p data-lang="zh" lang="zh">中国弓弦乐器演奏大师刘明源得意门生，板胡演奏家沈诚受新加坡二胡学会之邀来新，在"琴韵"演奏会演出。</p>
 <p data-lang="en" lang="en" hidden>Shen Cheng, the accomplished banhu virtuoso and prized student of Chinese bowed-string master Liu Mingyuan, was invited by the Singapore Erhu Society to perform at the "Qin Yun" concert.</p>

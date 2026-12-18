@@ -7,7 +7,7 @@ excerpt_en: "The year-old Erhu Society, formed by lovers of the two-string Chine
 date: 1996-12-17
 bilingual: true
 ---
-{% include center-caption-image.html src="/files/debut-concert.png" maxWidth="70%" %}
+{% include center-caption-image.html src="/files/debut-concert.webp" maxWidth="70%" %}
 
 <div data-lang="zh" lang="zh" markdown="1">
 
