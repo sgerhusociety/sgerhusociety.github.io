@@ -8,7 +8,10 @@
          {% if include.maxWidth %}style="max-width: {{ include.maxWidth }};"{% endif %}
          loading="lazy"
          decoding="async" />
-    <figcaption>{{ include.caption }}</figcaption>
+    <figcaption data-lang="zh" lang="zh">{{ include.caption }}</figcaption>
+    {% if include.caption_en %}
+    <figcaption data-lang="en" lang="en" hidden>{{ include.caption_en }}</figcaption>
+    {% endif %}
 </figure>
 {% else %}
 <figure>
