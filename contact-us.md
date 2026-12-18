@@ -42,8 +42,7 @@ description: 欢迎与我们联系，了解更多信息或加入新加坡二胡�
             <a href="https://docs.google.com/forms/d/e/1FAIpQLSdNB75n2WBfi-zNgvh3dFN_g6YdLgcQ-r7z-XS_pCQQ1UTpZA/viewform" 
                target="_blank" 
                class="btn-primary membership-btn">
-               <span data-lang="zh">📝 填写表格加入学会</span><span data-lang="en" hidden>📝 Fill Form to Join</span><br>
-               <span class="btn-subtitle"><span data-lang="zh">填写表格加入学会</span><span data-lang="en" hidden>Fill Form to Join</span></span>
+               <span data-lang="zh">📝 填写表格加入学会</span><span data-lang="en" hidden>📝 Fill Form to Join</span>
             </a>
         </div>
     </div>
