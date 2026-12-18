@@ -34,8 +34,6 @@ bilingual: true
 <div data-lang="en" lang="en" hidden markdown="1">
 With exquisite performances, the audience galloped across the Mongolian grasslands, drifted among the small bridges and flowing waters of Jiangnan, and felt the joy of the northern harvest... After listening, it felt as though they had travelled across China, north and south.
 
-[With exquisite performances, the audience galloped across the Mongolian grasslands, drifted among the small bridges and flowing waters of Jiangnan, and felt the joy of the northern harvest... After listening, it felt as though they had travelled across China, north and south.
-
 Many Chinese music enthusiasts will remember the concert "Qin Yuan 2023" from a year ago. After nearly a year of waiting, audiences looked forward to "Qin Yuan 2024". On the evening of 23 November 2024, the Singapore Erhu Society once again appeared at the Festive Arts Theatre, Our Tampines Hub, meeting the public with a brand-new programme. As with last year, "Qin Yuan 2024" was also a charity concert: members of the public could collect complimentary tickets with their identity cards, and all tickets were claimed within a single day.
 
 "Qin Yuan 2024" was once again conceived and planned by Prof. Wang Fang Liang, president of the Singapore Erhu Society. If last year's concert was about "popularising" the erhu, this year can be said to have given audiences a deeper understanding of the instrument. In repertoire selection, apart from traditional erhu favourites, Wang Fang Liang specially chose several pieces rarely performed on community stages; in presentation, dance was added to interact with the erhu, striving for a fresh feeling.
@@ -53,6 +51,6 @@ At the end of the concert, Wang Fang Liang joined all the players to present "Yo
 
 Next year marks the 30th anniversary of the Singapore Erhu Society, and this concert is surely a warm-up for next year's 30th-anniversary activities. Over 30 years, the Society has provided a platform for erhu enthusiasts of all ages and professions to exchange, practise, encourage one another and progress together, making friends through music and cultivating the self through music. May the Singapore Erhu Society continue to thrive.
 
-#### Lianhe Zaobao, 11 December 2024]
+#### Lianhe Zaobao, 11 December 2024
 </div>
 <!--more-->
