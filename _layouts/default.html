@@ -35,27 +35,7 @@
 			<script type="application/ld+json">
 			{
 			  "@context": "https://schema.org",
-			  "@type": "{% if page.layout == 'post' %}Article{% else %}Organization{% endif %}",
-			  {% if page.layout == 'post' %}
-			  "headline": {{ page.title | jsonify }},
-			  "datePublished": "{{ page.date | date_to_xmlschema }}",
-			  "dateModified": "{{ page.date | date_to_xmlschema }}",
-			  "author": {
-			    "@type": "Organization",
-			    "name": "Singapore Erhu Society",
-			    "url": "{{ site.url }}"
-			  },
-			  "publisher": {
-			    "@type": "Organization",
-			    "name": "Singapore Erhu Society",
-			    "logo": {
-			      "@type": "ImageObject",
-			      "url": "{{ site.url }}/files/logo.jpg"
-			    }
-			  },
-		  "image": "{{ site.url }}/files/{% if page.image %}{{ page.image }}{% else %}og-image.webp{% endif %}",
-		  "description": {{ page.excerpt | strip_html | strip_newlines | truncate: 160 | jsonify }}
-		  {% else %}
+			  "@type": "Organization",
 		  "name": "Singapore Erhu Society",
 		  "alternateName": "新加坡二胡学会",
 		  "url": "{{ site.url }}",
@@ -70,7 +50,6 @@
 			  "sameAs": [
 			    "https://www.facebook.com/sgerhusociety"
 			  ]
-			  {% endif %}
 			}
 			</script>
 			
@@ -144,9 +123,9 @@
 						<h3><span data-lang="zh">快速链接</span><span data-lang="en" hidden>Quick Links</span></h3>
 						<ul class="footer-links">
 							<li><a href="/"><span data-lang="zh">🏠 主页</span><span data-lang="en" hidden>🏠 Home</span></a></li>
-							<li><a href="/about/"><span data-lang="zh">ℹ️ 关于</span><span data-lang="en" hidden>ℹ️ About</a></li>
-							<li><a href="/blog/"><span data-lang="zh">📰 动态</span><span data-lang="en" hidden>📰 News</a></li>
-							<li><a href="/contact-us"><span data-lang="zh">✉️ 联系</span><span data-lang="en" hidden>✉️ Contact</a></li>
+							<li><a href="/about/"><span data-lang="zh">ℹ️ 关于</span><span data-lang="en" hidden>ℹ️ About</span></a></li>
+							<li><a href="/blog/"><span data-lang="zh">📰 动态</span><span data-lang="en" hidden>📰 News</span></a></li>
+							<li><a href="/contact-us"><span data-lang="zh">✉️ 联系</span><span data-lang="en" hidden>✉️ Contact</span></a></li>
 						</ul>
 					</div>
 					
@@ -159,7 +138,7 @@
 								</a>
 							</li>
 							<li>
-								<a href="https://www.facebook.com/sgerhusociety" target="_blank">
+								<a href="https://www.facebook.com/sgerhusociety" target="_blank" rel="noopener">
 									<span class="footer-icon">📘</span> Facebook
 								</a>
 							</li>

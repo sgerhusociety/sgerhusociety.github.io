@@ -27,7 +27,7 @@ description: 欢迎与我们联系，了解更多信息或加入新加坡二胡�
                 <div class="contact-icon">📘</div>
                 <div class="contact-details">
                     <h3>Facebook</h3>
-                    <a href="https://www.facebook.com/sgerhusociety" target="_blank">@sgerhusociety</a>
+                    <a href="https://www.facebook.com/sgerhusociety" target="_blank" rel="noopener">@sgerhusociety</a>
                 </div>
             </div>
         </div>
@@ -40,7 +40,7 @@ description: 欢迎与我们联系，了解更多信息或加入新加坡二胡�
         </p>
         <div class="membership-cta">
             <a href="https://docs.google.com/forms/d/e/1FAIpQLSdNB75n2WBfi-zNgvh3dFN_g6YdLgcQ-r7z-XS_pCQQ1UTpZA/viewform" 
-               target="_blank" 
+               target="_blank" rel="noopener" 
                class="btn-primary membership-btn">
                <span data-lang="zh">📝 填写表格加入学会</span><span data-lang="en" hidden>📝 Fill Form to Join</span>
             </a>
